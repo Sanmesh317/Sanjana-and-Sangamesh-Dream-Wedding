@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sangamesh &amp; Umamaheshwari — Shubha Vivaha</title>
+  <meta name="description" content="Together with our families, we warmly invite you to celebrate the wedding of Sangamesh and Umamaheshwari in February 2027. #Sanmesh" />
+
+  <!-- WhatsApp / Social Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sangamesh &amp; Umamaheshwari — ಶುಭ ವಿವಾಹ" />
+  <meta property="og:description" content="Join us to celebrate our wedding in Gulbarga &amp; Bengaluru. Tap for events, travel note, venues, and RSVP. #Sanmesh" />
+  <meta property="og:image" content="https://sanmesh317.github.io/Sangamesh-Sanjana-Wedding-Invite/images/preview.jpg" />
+  <meta property="og:url" content="https://sanmesh317.github.io/Sangamesh-Sanjana-Wedding-Invite/" />
+
+  <!-- Google Fonts: Classic Serif, Cursive Script, Body & Kannada -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Noto+Serif+Kannada:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Optional Background Music (Upload your flute mp3 to audio/flute.mp3) -->
+  <audio id="bgMusic" loop preload="none">
+    <source src="audio/flute.mp3" type="audio/mpeg" />
+  </audio>
+  <button id="musicToggle" class="music-btn" aria-label="Toggle wedding music" title="Play / Pause Flute Music">
+    <span id="musicIcon">&#9835;</span>
+    <span id="musicLabel">Play Music</span>
+  </button>
+
+  <!-- Sticky Navigation -->
+  <header class="navbar">
+    <a href="#home" class="brand">#Sanmesh</a>
+    <nav class="nav-links">
+      <a href="#family">Family</a>
+      <a href="#story">Story</a>
+      <a href="#events">Events</a>
+      <a href="#travel">Travel</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#rsvp" class="nav-cta">RSVP</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section with Temple Arch Frame -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="temple-arch fade-in">
+      <!-- Cute Minimalist Ganesha Emblem -->
+      <div class="ganesha-wrap" aria-hidden="true">
+        <svg class="ganesha-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Halo -->
+          <circle cx="50" cy="50" r="44" stroke="#E6C775" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.7" />
+          <!-- Crown -->
+          <path d="M36 27 C42 15, 58 15, 64 27 Z" fill="#D4AF37" />
+          <circle cx="50" cy="14" r="3.5" fill="#F4DF9E" />
+          <!-- Ears -->
+          <path d="M32 34 C18 32, 16 54, 29 56 C31 56, 33 50, 33 44 Z" fill="#D4AF37" opacity="0.9" />
+          <path d="M68 34 C82 32, 84 54, 71 56 C69 56, 67 50, 67 44 Z" fill="#D4AF37" opacity="0.9" />
+          <!-- Head -->
+          <circle cx="50" cy="45" r="18" fill="#F4DF9E" />
+          <!-- Tilak -->
+          <path d="M46 34 L54 34 M47 37 L53 37" stroke="#6B0F1A" stroke-width="1.6" stroke-linecap="round" />
+          <circle cx="50" cy="39.5" r="1.4" fill="#6B0F1A" />
+          <!-- Cute Eyes -->
+          <circle cx="43" cy="44" r="2" fill="#4A0810" />
+          <circle cx="57" cy="44" r="2" fill="#4A0810" />
+          <!-- Trunk -->
+          <path d="M50 47 C50 58, 51 68, 59 69 C64 69, 65 64, 61 62" stroke="#D4AF37" stroke-width="5.5" stroke-linecap="round" fill="none" />
+          <!-- Lotus Base -->
+          <path d="M30 78 Q50 86 70 78 Q50 72 30 78 Z" fill="#D4AF37" opacity="0.85" />
+        </svg>
+      </div>
+
+      <p class="kannada-blessing">॥ ಶ್ರೀ ಗಣೇಶಾಯ ನಮಃ ॥</p>
+      <p class="shubha-vivaha">ಶುಭ ವಿವಾಹ</p>
+
+      <h1 class="couple-names">
+        Sangamesh
+        <span class="ampersand">&amp;</span>
+        Umamaheshwari
+      </h1>
+
+      <div class="gold-divider">
+        <span>&#10048;</span>
+      </div>
+
+      <p class="wedding-date">Friday, 12 February 2027 &bull; 9:23 AM</p>
+      <p class="wedding-location">Gulbarga &amp; Bengaluru</p>
+      <p class="hashtag-pill">#Sanmesh</p>
+
+      <!-- Live Countdown -->
+      <div class="countdown" id="countdown" aria-label="Countdown to Muhurtham">
+        <div class="time-box"><span id="days">00</span><small>Days</small></div>
+        <div class="time-box"><span id="hours">00</span><small>Hours</small></div>
+        <div class="time-box"><span id="minutes">00</span><small>Mins</small></div>
+        <div class="time-box"><span id="seconds">00</span><small>Secs</small></div>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#events" class="btn btn-gold">View Events</a>
+        <a href="#rsvp" class="btn btn-outline">Confirm RSVP</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Family & Blessings Section -->
+  <section id="family" class="section family-section">
+    <div class="container narrow fade-in">
+      <p class="section-tag">With The Blessings Of Our Families</p>
+      <h2 class="section-title">A Sacred Union</h2>
+      <p class="lead-text">
+        We joyfully invite you to grace our wedding celebrations with your presence, love, and blessings as we begin our journey together.
+      </p>
+
+      <div class="family-grid">
+        <div class="family-card">
+          <span class="diya-icon" aria-hidden="true">&#129684;</span>
+          <h3>Groom</h3>
+          <p class="person-name">Sangamesh</p>
+          <p class="parents-label">Son of</p>
+          <p class="parents-names">Smt. Vidyavati &amp; Sri Nagaraj Ainapur</p>
+        </div>
+
+        <div class="family-card">
+          <span class="diya-icon" aria-hidden="true">&#129684;</span>
+          <h3>Bride</h3>
+          <p class="person-name">Umamaheshwari</p>
+          <p class="parents-label">Daughter of</p>
+          <p class="parents-names">Smt. Sujatha L &amp; Sri Shivakumar KG</p>
+        </div>
+      </div>
+
+      <a
+        class="btn btn-maroon"
+        target="_blank"
+        rel="noopener noreferrer"
+        href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sangamesh+%26+Umamaheshwari+Wedding+%28%23Sanmesh%29&dates=20270212T035300Z/20270212T103000Z&details=Muhurtham+at+9%3A23+AM+followed+by+The+Wedding+Celebration+at+Bablad+Matha%2C+Gulbarga.&location=Bablad+Matha%2C+Gulbarga%2C+Karnataka+585316"
+      >
+        + Save Muhurtham to Google Calendar
+      </a>
+    </div>
+  </section>
+
+  <!-- Our Story Timeline -->
+  <section id="story" class="section story-section">
+    <div class="container narrow fade-in">
+      <p class="section-tag">How It All Began</p>
+      <h2 class="section-title">Our Story</h2>
+
+      <div class="timeline">
+        <!-- EDIT: Replace these 3 milestones with your own story -->
+        <div class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <span class="timeline-date">First Meeting</span>
+            <h3>When Paths Crossed</h3>
+            <p>Add a short line about how you both first met or were introduced by your families.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <span class="timeline-date">The Yes</span>
+            <h3>Two Families, One Heart</h3>
+            <p>Add a brief memory about the moment you both knew it was meant to be.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <span class="timeline-date">February 2027</span>
+            <h3>Forever Begins</h3>
+            <p>Surrounded by our loved ones in Gulbarga and Bengaluru, we step into our new chapter.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wedding Events Schedule -->
+  <section id="events" class="section events-section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-tag">Celebrations</p>
+        <h2 class="section-title">Wedding Schedule</h2>
+      </div>
+
+      <div class="events-grid">
+        <!-- A. Bale Shastra -->
+        <article class="event-card fade-in">
+          <div class="event-top">
+            <span class="event-badge">09 Feb 2027</span>
+            <h3>Bale Shastra</h3>
+            <ul class="event-details">
+              <li><strong>Time:</strong> 10:00 AM</li>
+              <li><strong>Venue:</strong> Sangamesh's Home, Gulbarga</li>
+              <li><strong>Dress Code:</strong> Traditional Ilkal Sarees for ladies; optional theme for gents</li>
+            </ul>
+          </div>
+          <span class="btn btn-map disabled">Google Map Link — To Be Shared</span>
+        </article>
+
+        <!-- B. Mehendi -->
+        <article class="event-card fade-in">
+          <div class="event-top">
+            <span class="event-badge">09 Feb 2027</span>
+            <h3>Mehendi</h3>
+            <ul class="event-details">
+              <li><strong>Time:</strong> 5:30 PM onwards</li>
+              <li><strong>Venue:</strong> Sangamesh's Home, Gulbarga</li>
+              <li><strong>Dress Code:</strong> To be announced</li>
+            </ul>
+          </div>
+          <span class="btn btn-map disabled">Google Map Link — To Be Shared</span>
+        </article>
+
+        <!-- C. Haldi -->
+        <article class="event-card fade-in">
+          <div class="event-top">
+            <span class="event-badge">10 Feb 2027</span>
+            <h3>Haldi</h3>
+            <ul class="event-details">
+              <li><strong>Time:</strong> 5:30 PM onwards</li>
+              <li><strong>Venue:</strong> To be announced</li>
+              <li><strong>Dress Code:</strong> To be announced</li>
+            </ul>
+          </div>
+          <span class="btn btn-map disabled">Google Map Link — To Be Shared</span>
+        </article>
+
+        <!-- D. Muhurtham (Featured) -->
+        <article class="event-card featured fade-in">
+          <div class="event-top">
+            <span class="event-badge gold">12 Feb 2027 &bull; Main Ceremony</span>
+            <h3>Muhurtham</h3>
+            <ul class="event-details">
+              <li><strong>Time:</strong> 9:23 AM</li>
+              <li><strong>Venue:</strong> Bablad Matha, Gulbarga</li>
+              <li><strong>Dress Code:</strong> Traditional Indian Attire</li>
+            </ul>
+          </div>
+          <a href="https://maps.google.com/?q=GV25%2BV3F,+Bablad,+Karnataka+585316" target="_blank" rel="noopener noreferrer" class="btn btn-map">
+            Open in Google Maps &rarr;
+          </a>
+        </article>
+
+        <!-- E. The Wedding Celebration -->
+        <article class="event-card fade-in">
+          <div class="event-top">
+            <span class="event-badge">12 Feb 2027</span>
+            <h3>The Wedding Celebration</h3>
+            <ul class="event-details">
+              <li><strong>Time:</strong> 12:30 PM onwards</li>
+              <li><strong>Venue:</strong> Bablad Matha, Gulbarga</li>
+              <li><strong>Dress Code:</strong> Optional</li>
+            </ul>
+          </div>
+          <a href="https://maps.google.com/?q=GV25%2BV3F,+Bablad,+Karnataka+585316" target="_blank" rel="noopener noreferrer" class="btn btn-map">
+            Open in Google Maps &rarr;
+          </a>
+        </article>
+
+        <!-- F. Evening Soirée -->
+        <article class="event-card fade-in">
+          <div class="event-top">
+            <span class="event-badge">14 Feb 2027 &bull; Bengaluru</span>
+            <h3>Evening Soirée</h3>
+            <ul class="event-details">
+              <li><strong>Time:</strong> 6:30 PM onwards</li>
+              <li><strong>Venue:</strong> Sapthapadi Palace, Rajaji Nagar, Bengaluru</li>
+              <li><strong>Dress Code:</strong> Optional</li>
+            </ul>
+          </div>
+          <a href="https://www.google.com/maps/dir//Sapthapadi+Palace+and+Sapthagiri+Palace,+15%2F18,+Chord+Rd,+Rajaji+Nagar+Industrial+Town,+Rajajinagar,+Bengaluru,+Karnataka+560010/@12.9794666,77.5460341,16.75z/data=!4m17!1m7!3m6!1s0x3bae3dee4c0b3b17:0x4c479d9db0a17c4b!2sSapthapadi+Palace+and+Sapthagiri+Palace!8m2!3d12.979158!4d77.5486131!16s%2Fg%2F11cksjyzq0!4m8!1m0!1m5!1m1!1s0x3bae3dee4c0b3b17:0x4c479d9db0a17c4b!2m2!1d77.5486224!2d12.9791515!3e0?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="btn btn-map">
+            Open in Google Maps &rarr;
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Travel & Train Booking Note -->
+  <section id="travel" class="section travel-section">
+    <div class="container narrow fade-in">
+      <div class="travel-card">
+        <p class="section-tag">For Our Outstation Cousins &amp; Guests</p>
+        <h2 class="section-title">A Humble Travel Note</h2>
+        <p class="travel-intro">
+          Since train tickets to Gulbarga fill up quickly once IRCTC bookings open, we kindly request our outstation cousins and guests to plan and book their tickets early:
+        </p>
+
+        <div class="travel-dates">
+          <div class="travel-box">
+            <span class="travel-label">Attending Haldi &amp; Mehendi</span>
+            <p class="travel-deadline">Book by 09 Dec 2026</p>
+          </div>
+          <div class="travel-box">
+            <span class="travel-label">Attending Muhurtham &amp; Wedding Only</span>
+            <p class="travel-deadline">Book by 12 Dec 2026</p>
+          </div>
+        </div>
+
+        <p class="travel-footnote">
+          Please confirm which events you will be joining so we can arrange your stay and local transport comfortably.
+        </p>
+        <a href="#rsvp" class="btn btn-gold">Confirm Attendance &amp; Travel in RSVP &darr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery -->
+  <section id="gallery" class="section gallery-section">
+    <div class="container fade-in">
+      <div class="section-header">
+        <p class="section-tag">Moments</p>
+        <h2 class="section-title">Photo Gallery</h2>
+      </div>
+
+      <!-- EDIT: Upload your photos into images/gallery-1.jpg through gallery-4.jpg -->
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="images/gallery-1.jpg" alt="Sangamesh and Umamaheshwari Photo 1" onerror="this.style.display='none'" />
+          <span class="gallery-placeholder">Upload images/gallery-1.jpg</span>
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery-2.jpg" alt="Sangamesh and Umamaheshwari Photo 2" onerror="this.style.display='none'" />
+          <span class="gallery-placeholder">Upload images/gallery-2.jpg</span>
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery-3.jpg" alt="Sangamesh and Umamaheshwari Photo 3" onerror="this.style.display='none'" />
+          <span class="gallery-placeholder">Upload images/gallery-3.jpg</span>
+        </div>
+        <div class="gallery-item">
+          <img src="images/gallery-4.jpg" alt="Sangamesh and Umamaheshwari Photo 4" onerror="this.style.display='none'" />
+          <span class="gallery-placeholder">Upload images/gallery-4.jpg</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RSVP Section (WhatsApp + Google Form) -->
+  <section id="rsvp" class="section rsvp-section">
+    <div class="container narrow fade-in">
+      <p class="section-tag">Kindly Respond</p>
+      <h2 class="section-title">RSVP</h2>
+      <p class="lead-text">
+        Let us know which celebrations you will be joining so we can welcome you warmly.
+      </p>
+
+      <form id="rsvpForm" class="rsvp-form">
+        <div class="form-group">
+          <label for="guestName">Your Full Name *</label>
+          <input type="text" id="guestName" placeholder="e.g., Rohan Kulkarni" required />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="attendance">Will you attend? *</label>
+            <select id="attendance" required>
+              <option value="Joyfully Accepts">Yes, we'll be there!</option>
+              <option value="Regretfully Declines">Sorry, can't make it</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="guestsCount">Number of Guests</label>
+            <select id="guestsCount">
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5+">5+ Guests</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Which events are you attending?</label>
+          <div class="checkbox-grid">
+            <label class="check-item"><input type="checkbox" name="eventsAttending" value="Bale Shastra & Mehendi (9 Feb)" /> Bale Shastra &amp; Mehendi (9 Feb)</label>
+            <label class="check-item"><input type="checkbox" name="eventsAttending" value="Haldi (10 Feb)" /> Haldi (10 Feb)</label>
+            <label class="check-item"><input type="checkbox" name="eventsAttending" value="Muhurtham & Wedding (12 Feb)" checked /> Muhurtham &amp; Wedding (12 Feb)</label>
+            <label class="check-item"><input type="checkbox" name="eventsAttending" value="Evening Soirée, Bengaluru (14 Feb)" /> Evening Soirée, Bengaluru (14 Feb)</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="travelStatus">Outstation Travel / Train Booking Status</label>
+          <select id="travelStatus">
+            <option value="Local guest (no train needed)">Local guest (no train needed)</option>
+            <option value="Will book by 09 Dec 2026 (for Haldi/Mehendi)">Will book by 09 Dec 2026 (attending Haldi/Mehendi)</option>
+            <option value="Will book by 12 Dec 2026 (for Wedding)">Will book by 12 Dec 2026 (attending Wedding)</option>
+            <option value="Already booked / Travelling by road">Already booked / Travelling by road</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="whatsappTarget">Send WhatsApp RSVP to:</label>
+          <select id="whatsappTarget">
+            <option value="916360729187">Contact 1 (+91 63607 29187)</option>
+            <option value="918431046448">Contact 2 (+91 84310 46448)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="guestNote">Blessings / Message (Optional)</label>
+          <textarea id="guestNote" rows="3" placeholder="Wishing Sangamesh &amp; Umamaheshwari a lifetime of happiness!"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-maroon btn-full">Send RSVP on WhatsApp</button>
+
+        <!-- Google Form Alternative -->
+        <div class="rsvp-alt">
+          <span>or</span>
+          <!-- EDIT: Replace # with your Google Form link -->
+          <a href="https://forms.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-full">
+            Fill Google Form Instead
+          </a>
+        </div>
+      </form>
+
+      <!-- Contact Persons -->
+      <div class="contacts-box">
+        <h3>Need Directions or Assistance?</h3>
+        <div class="contact-links">
+          <a href="tel:+916360729187" class="contact-pill">&#9742; +91 63607 29187</a>
+          <a href="tel:+919071531379" class="contact-pill">&#9742; +91 90715 31379</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="footer-kannada">ಶುಭ ವಿವಾಹ</p>
+    <p class="footer-names">Sangamesh &amp; Umamaheshwari</p>
+    <p class="footer-hashtag">#Sanmesh</p>
+    <p class="footer-note">We look forward to celebrating with you and your family.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
