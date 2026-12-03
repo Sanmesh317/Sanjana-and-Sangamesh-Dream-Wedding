@@ -1,172 +1,299 @@
-:root {
-  --ivory: #FFF8EF;
-  --blush: #F7ECE4;
-  --mulberry: #732C3F;
-  --rose-gold: #BD846D;
-  --sage: #6B7D67;
-  --sage-soft: #EEF2EB;
-  --charcoal: #362B29;
-  --muted: #6E5D59;
-  --white: #FFFFFF;
-  --border-soft: rgba(189, 132, 109, 0.35);
-  --shadow: 0 12px 32px rgba(54, 43, 41, 0.06);
-}
+// =========================================================
+// 1. FALLING ROYAL GLITTER OVER HERO
+// =========================================================
+(function initGlitter() {
+  const canvas = document.getElementById("glitterCanvas");
+  if (!canvas) return;
+  const ctx = canvas.getContext("2d");
+  let particles = [];
 
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-/* Ivory Silk Base + Fine-Line Sage Jasmine / Eucalyptus Sprig Pattern */
-body {
-  font-family: "Libre Baskerville", Georgia, serif;
-  color: var(--charcoal);
-  background-color: var(--ivory);
-  line-height: 1.75;
-  font-size: 15px;
-  overflow-x: hidden;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'%3E%3Cg fill='none' stroke='%236B7D67' stroke-opacity='0.14' stroke-width='0.9' stroke-linecap='round'%3E%3Cpath d='M35 190 C55 150, 75 110, 105 45'/%3E%3Cpath d='M58 145 C42 138, 36 126, 48 122 C58 119, 64 132, 58 145 Z'/%3E%3Cpath d='M72 115 C90 112, 98 100, 88 94 C78 88, 70 100, 72 115 Z'/%3E%3Cpath d='M86 84 C70 78, 66 66, 76 62 C86 58, 92 70, 86 84 Z'/%3E%3Ccircle cx='105' cy='42' r='3.5'/%3E%3Cpath d='M185 210 C170 175, 165 140, 195 95'/%3E%3Cpath d='M174 166 C158 164, 152 152, 162 146 C172 142, 178 154, 174 166 Z'/%3E%3Cpath d='M180 132 C196 130, 202 118, 192 112 C182 108, 176 120, 180 132 Z'/%3E%3Ccircle cx='196' cy='91' r='3'/%3E%3C/g%3E%3C/svg%3E");
-}
-
-/* Rose Petal Confetti Layer */
-.petal-container {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 999;
-  overflow: hidden;
-}
-
-.rose-petal {
-  position: absolute;
-  top: -30px;
-  width: 18px;
-  height: 14px;
-  border-radius: 75% 25% 70% 30% / 65% 35% 65% 35%;
-  opacity: 0.9;
-  animation: petalFall linear forwards;
-}
-
-@keyframes petalFall {
-  0% {
-    transform: translateY(0) translateX(0) rotate(0deg);
-    opacity: 0.95;
+  function resize() {
+    canvas.width = canvas.offsetWidth;
+    canvas.height = canvas.offsetHeight;
   }
-  50% {
-    transform: translateY(50vh) translateX(var(--sway)) rotate(180deg);
-    opacity: 0.85;
+
+  function createParticles() {
+    particles = [];
+    const count = Math.min(65, Math.floor(canvas.width / 18));
+    const colors = ["#FFF8EF", "#EBD0B3", "#BD846D", "#FFFFFF"];
+    for (let i = 0; i < count; i++) {
+      particles.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 2.1 + 0.8,
+        vy: Math.random() * 0.55 + 0.2,
+        vx: (Math.random() - 0.5) * 0.3,
+        alpha: Math.random(),
+        pulse: Math.random() * 0.025 + 0.008,
+        color: colors[Math.floor(Math.random() * colors.length)]
+      });
+    }
   }
-  100% {
-    transform: translateY(105vh) translateX(calc(var(--sway) * -1)) rotate(360deg);
-    opacity: 0;
+
+  function animate() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    for (const p of particles) {
+      p.y += p.vy;
+      p.x += p.vx;
+      p.alpha += p.pulse;
+      if (p.alpha > 1 || p.alpha < 0.15) p.pulse *= -1;
+      if (p.y > canvas.height) {
+        p.y = -6;
+        p.x = Math.random() * canvas.width;
+      }
+
+      ctx.save();
+      ctx.globalAlpha = Math.max(0.1, Math.min(1, p.alpha));
+      ctx.fillStyle = p.color;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+    requestAnimationFrame(animate);
+  }
+
+  resize();
+  createParticles();
+  animate();
+  window.addEventListener("resize", () => {
+    resize();
+    createParticles();
+  });
+})();
+
+// =========================================================
+// 2. SCRATCH-TO-REVEAL DATE CARD + ROSE PETAL SHOWER
+// =========================================================
+function triggerRosePetals() {
+  const container = document.getElementById("petalContainer");
+  const shades = ["#732C3F", "#A64B62", "#BD846D", "#D99B8C", "#E6B8B8"];
+
+  for (let i = 0; i < 48; i++) {
+    const petal = document.createElement("span");
+    petal.className = "rose-petal";
+    petal.style.left = `${Math.random() * 100}vw`;
+    petal.style.background = shades[Math.floor(Math.random() * shades.length)];
+    petal.style.setProperty("--sway", `${(Math.random() - 0.5) * 140}px`);
+    const duration = 3.2 + Math.random() * 2.6;
+    petal.style.animationDuration = `${duration}s`;
+    petal.style.animationDelay = `${Math.random() * 0.9}s`;
+    container.appendChild(petal);
+
+    setTimeout(() => petal.remove(), (duration + 1.2) * 1000);
   }
 }
 
-/* Editorial Ivory Navbar */
-.navbar {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 68px;
-  padding: 0 5%;
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  align-items: center;
-  background: rgba(255, 248, 239, 0.92);
-  backdrop-filter: blur(8px);
-  border-bottom: 1px solid rgba(107, 125, 103, 0.16);
-  z-index: 100;
-}
+(function initScratchCard() {
+  const canvas = document.getElementById("scratchCanvas");
+  const fallbackBtn = document.getElementById("revealFallbackBtn");
+  if (!canvas) return;
+  const ctx = canvas.getContext("2d");
+  let isDrawing = false;
+  let revealed = false;
 
-.monogram {
-  font-family: "Libre Baskerville", serif;
-  font-size: 1.3rem;
-  letter-spacing: 2px;
-  color: var(--charcoal);
-  text-decoration: none;
-  justify-self: start;
-}
+  // Paint Rose-Gold Foil Cover
+  const grad = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
+  grad.addColorStop(0, "#D6A894");
+  grad.addColorStop(0.5, "#BD846D");
+  grad.addColorStop(1, "#A86F59");
+  ctx.fillStyle = grad;
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-.monogram span {
-  font-style: italic;
-  color: var(--sage);
-  margin: 0 2px;
-}
+  // Subtle foil text
+  ctx.fillStyle = "#FFF8EF";
+  ctx.font = "italic 16px 'Libre Baskerville', serif";
+  ctx.textAlign = "center";
+  ctx.fillText("Scratch Here to Reveal", canvas.width / 2, canvas.height / 2 + 6);
 
-.nav-links {
-  display: flex;
-  gap: 1.6rem;
-  justify-self: center;
-}
+  function getPos(e) {
+    const rect = canvas.getBoundingClientRect();
+    const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+    const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+    return {
+      x: ((clientX - rect.left) / rect.width) * canvas.width,
+      y: ((clientY - rect.top) / rect.height) * canvas.height
+    };
+  }
 
-.nav-links a {
-  text-decoration: none;
-  font-size: 0.72rem;
-  letter-spacing: 2.2px;
-  text-transform: uppercase;
-  color: var(--charcoal);
-  transition: color 0.2s ease;
-}
+  function scratch(e) {
+    if (!isDrawing || revealed) return;
+    e.preventDefault();
+    const { x, y } = getPos(e);
+    ctx.globalCompositeOperation = "destination-out";
+    ctx.beginPath();
+    ctx.arc(x, y, 22, 0, Math.PI * 2);
+    ctx.fill();
+    checkReveal();
+  }
 
-.nav-links a:hover {
-  color: var(--mulberry);
-}
+  function checkReveal() {
+    const data = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
+    let cleared = 0;
+    for (let i = 3; i < data.length; i += 16) {
+      if (data[i] === 0) cleared++;
+    }
+    const percent = (cleared / (data.length / 16)) * 100;
+    if (percent > 42) finishReveal();
+  }
 
-.nav-actions {
-  display: flex;
-  align-items: center;
-  gap: 0.7rem;
-  justify-self: end;
-}
+  function finishReveal() {
+    if (revealed) return;
+    revealed = true;
+    canvas.style.transition = "opacity 0.5s ease";
+    canvas.style.opacity = "0";
+    setTimeout(() => (canvas.style.display = "none"), 500);
+    if (fallbackBtn) fallbackBtn.style.display = "none";
+    triggerRosePetals();
+  }
 
-.icon-circle {
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  border: 1px solid rgba(107, 125, 103, 0.45);
-  background: var(--ivory);
-  color: var(--sage);
-  cursor: pointer;
-  display: grid;
-  place-items: center;
-  font-size: 0.95rem;
-  transition: background 0.2s ease, color 0.2s ease;
-}
+  canvas.addEventListener("mousedown", (e) => { isDrawing = true; scratch(e); });
+  canvas.addEventListener("mousemove", scratch);
+  window.addEventListener("mouseup", () => (isDrawing = false));
 
-.icon-circle.playing,
-.icon-circle:hover {
-  background: var(--sage);
-  color: var(--ivory);
-}
+  canvas.addEventListener("touchstart", (e) => { isDrawing = true; scratch(e); }, { passive: false });
+  canvas.addEventListener("touchmove", scratch, { passive: false });
+  window.addEventListener("touchend", () => (isDrawing = false));
 
-.pill-cta {
-  display: inline-block;
-  padding: 0.55rem 1.25rem;
-  border-radius: 999px;
-  background: var(--sage);
-  color: var(--ivory);
-  border: none;
-  font-family: "Libre Baskerville", serif;
-  font-size: 0.68rem;
-  letter-spacing: 1.8px;
-  text-transform: uppercase;
-  text-decoration: none;
-  cursor: pointer;
-  transition: background 0.2s ease, transform 0.2s ease;
-}
+  if (fallbackBtn) {
+    fallbackBtn.addEventListener("click", finishReveal);
+  }
+})();
 
-.pill-cta:hover {
-  background: var(--mulberry);
-  transform: translateY(-1px);
-}
+// =========================================================
+// 3. LIVE COUNTDOWN TIMER (IST: 12 Feb 2027, 9:23 AM)
+// =========================================================
+const muhurthamDate = new Date("2027-02-12T09:23:00+05:30").getTime();
 
-/* Dreamy Full-Bleed Hero */
-.hero {
-  position: relative;
-  min-height: 100vh
+function updateCountdown() {
+  const gap = muhurthamDate - Date.now();
+  if (gap <= 0) {
+    document.getElementById("countdown").innerHTML =
+      '<p style="grid-column:1/-1; font-style:italic; color:#732C3F;">Shubha Vivaha! Today is the Wedding Day!</p>';
+    return;
+  }
+  const days = Math.floor(gap / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((gap % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  const minutes = Math.floor((gap % (1000 * 60 * 60)) / (1000 * 60));
+  const seconds = Math.floor((gap % (1000 * 60)) / 1000);
+
+  document.getElementById("days").textContent = String(days).padStart(2, "0");
+  document.getElementById("hours").textContent = String(hours).padStart(2, "0");
+  document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
+  document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+}
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+// =========================================================
+// 4. MUSIC TOGGLE & SHARE BUTTON
+// =========================================================
+const bgMusic = document.getElementById("bgMusic");
+const musicToggle = document.getElementById("musicToggle");
+let isPlaying = false;
+
+musicToggle.addEventListener("click", () => {
+  if (!isPlaying) {
+    bgMusic.play().then(() => {
+      isPlaying = true;
+      musicToggle.classList.add("playing");
+    }).catch(() => {
+      alert("Upload your flute track to audio/flute.mp3 in your repository to enable music.");
+    });
+  } else {
+    bgMusic.pause();
+    isPlaying = false;
+    musicToggle.classList.remove("playing");
+  }
+});
+
+document.getElementById("shareBtn").addEventListener("click", () => {
+  if (navigator.share) {
+    navigator.share({
+      title: "Sangamesh & Sanjana — Wedding Invitation",
+      text: "You are warmly invited to celebrate the wedding of Sangamesh & Sanjana! #Sanmesh",
+      url: window.location.href
+    }).catch(() => {});
+  } else {
+    document.getElementById("rsvp").scrollIntoView({ behavior: "smooth" });
+  }
+});
+
+// =========================================================
+// 5. DRESS CODE MODAL
+// =========================================================
+const dressModal = document.getElementById("dressModal");
+const dressModalTitle = document.getElementById("dressModalTitle");
+const dressModalBody = document.getElementById("dressModalBody");
+
+document.querySelectorAll("[data-dress-title]").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    dressModalTitle.textContent = btn.dataset.dressTitle;
+    dressModalBody.textContent = btn.dataset.dressBody;
+    dressModal.hidden = false;
+  });
+});
+
+document.getElementById("closeModal").addEventListener("click", () => {
+  dressModal.hidden = true;
+});
+dressModal.addEventListener("click", (e) => {
+  if (e.target === dressModal) dressModal.hidden = true;
+});
+
+// =========================================================
+// 6. INTERACTIVE WAX-SEAL RSVP & WHATSAPP SUBMIT
+// =========================================================
+const attendanceInput = document.getElementById("attendanceValue");
+document.querySelectorAll(".seal-card").forEach((card) => {
+  card.addEventListener("click", () => {
+    document.querySelectorAll(".seal-card").forEach((c) => c.classList.remove("active"));
+    card.classList.add("active");
+    attendanceInput.value = card.dataset.value;
+  });
+});
+
+document.getElementById("rsvpForm").addEventListener("submit", (e) => {
+  e.preventDefault();
+
+  const name = document.getElementById("guestName").value.trim();
+  const contact = document.getElementById("guestContact").value.trim();
+  const guests = document.getElementById("guestsCount").value;
+  const attendance = attendanceInput.value;
+  const travel = document.getElementById("travelStatus").value;
+  const song = document.getElementById("danceSong").value.trim();
+  const note = document.getElementById("guestNote").value.trim();
+  const targetNumber = document.getElementById("whatsappTarget").value;
+
+  const selectedEvents = Array.from(
+    document.querySelectorAll('input[name="eventsAttending"]:checked')
+  ).map((cb) => cb.value);
+
+  let msg = `Namaskara! Wedding RSVP for Sangamesh & Sanjana (#Sanmesh):\n\n`;
+  msg += `*Who:* ${name}\n`;
+  if (contact) msg += `*Contact:* ${contact}\n`;
+  msg += `*Response:* ${attendance}\n`;
+
+  if (attendance.startsWith("Count us in")) {
+    msg += `*Guests:* ${guests}\n`;
+    if (selectedEvents.length) msg += `*Celebrations:* ${selectedEvents.join(", ")}\n`;
+    msg += `*Travel:* ${travel}\n`;
+    if (song) msg += `*Dance Floor Song:* ${song}\n`;
+  }
+  if (note) msg += `*Message:* ${note}\n`;
+
+  window.open(`https://wa.me/${targetNumber}?text=${encodeURIComponent(msg)}`, "_blank");
+});
+
+// =========================================================
+// 7. SCROLL REVEAL
+// =========================================================
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) entry.target.classList.add("visible");
+    });
+  },
+  { threshold: 0.1 }
+);
+document.querySelectorAll(".fade-in").forEach((el) => observer.observe(el));
