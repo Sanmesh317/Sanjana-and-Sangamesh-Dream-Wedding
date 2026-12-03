@@ -1,817 +1,107 @@
-:root {
-  --maroon: #6b0f1a;
-  --maroon-deep: #430810;
-  --gold: #c99a2e;
-  --gold-light: #e8c97a;
-  --ivory: #fbf6ec;
-  --silk: #f4ead7;
-  --text-dark: #2c1810;
-  --text-muted: #654e45;
-  --white: #ffffff;
-  --radius: 16px;
-  --shadow: 0 12px 32px rgba(67, 8, 16, 0.1);
-}
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-/* Textured Ivory Silk + Subtle Mandala Watermark */
-body {
-  font-family: "Poppins", sans-serif;
-  color: var(--text-dark);
-  line-height: 1.65;
-  overflow-x: hidden;
-  background-color: var(--ivory);
-  background-image:
-    radial-gradient(circle at 50% 0%, rgba(201, 154, 46, 0.12), transparent 55%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%23c99a2e' stroke-opacity='0.1' stroke-width='1'%3E%3Ccircle cx='110' cy='110' r='90'/%3E%3Ccircle cx='110' cy='110' r='65' stroke-dasharray='4 4'/%3E%3Ccircle cx='110' cy='110' r='35'/%3E%3Cpath d='M110 20 L122 88 L190 110 L122 132 L110 200 L98 132 L30 110 L98 88 Z'/%3E%3C/g%3E%3C/svg%3E");
-}
-
-/* Floating Music Button */
-.music-btn {
-  position: fixed;
-  bottom: 1.25rem;
-  right: 1.25rem;
-  z-index: 200;
-  display: flex;
-  align-items: center;
-  gap: 0.45rem;
-  background: var(--maroon-deep);
-  color: var(--gold-light);
-  border: 1.5px solid var(--gold);
-  border-radius: 999px;
-  padding: 0.6rem 1rem;
-  font-family: inherit;
-  font-size: 0.82rem;
-  font-weight: 500;
-  cursor: pointer;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
-  transition: transform 0.2s ease, background 0.2s ease;
-}
-
-.music-btn:hover {
-  transform: translateY(-2px);
-  background: var(--maroon);
-}
-
-/* Navbar */
-.navbar {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  padding: 0.85rem 5%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: rgba(67, 8, 16, 0.94);
-  backdrop-filter: blur(8px);
-  z-index: 100;
-  border-bottom: 1px solid rgba(201, 154, 46, 0.4);
-}
-
-.brand {
-  font-family: "Cinzel", serif;
-  font-size: 1.15rem;
-  font-weight: 700;
-  color: var(--gold-light);
-  text-decoration: none;
-  letter-spacing: 1.5px;
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 1.1rem;
-  flex-wrap: wrap;
-}
-
-.nav-links a {
-  color: var(--ivory);
-  text-decoration: none;
-  font-size: 0.85rem;
-  transition: color 0.2s ease;
-}
-
-.nav-links a:hover {
-  color: var(--gold-light);
-}
-
-.nav-cta {
-  padding: 0.35rem 0.9rem;
-  border: 1px solid var(--gold);
-  border-radius: 999px;
-  color: var(--gold-light) !important;
-}
-
-/* Hero Section */
-.hero {
-  position: relative;
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 6rem 1rem 3.5rem;
-  /* EDIT: Upload images/hero.jpg to show your couple banner behind the arch */
-  background:
-    linear-gradient(180deg, rgba(67, 8, 16, 0.82), rgba(107, 15, 26, 0.9)),
-    url("images/hero.jpg") center/cover no-repeat,
-    radial-gradient(circle at top, #7f1522 0%, #3a060d 75%);
-  color: var(--ivory);
-  text-align: center;
-}
-
-.hero-overlay {
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(circle at center, transparent 30%, rgba(28, 3, 6, 0.55) 100%);
-  pointer-events: none;
-}
-
-/* Temple Arch Container */
-.temple-arch {
-  position: relative;
-  z-index: 2;
-  max-width: 680px;
-  width: 100%;
-  padding: 2.5rem 1.5rem 2.2rem;
-  border: 2px solid rgba(232, 201, 122, 0.65);
-  border-radius: 340px 340px 20px 20px;
-  background: rgba(58, 6, 13, 0.55);
-  box-shadow: 0 0 0 6px rgba(201, 154, 46, 0.14), 0 20px 45px rgba(0, 0, 0, 0.35);
-}
-
-.ganesha-icon {
-  width: 74px;
-  height: 74px;
-  margin-bottom: 0.35rem;
-}
-
-.kannada-blessing {
-  font-family: "Noto Serif Kannada", serif;
-  font-size: 0.9rem;
-  color: var(--gold-light);
-  letter-spacing: 0.5px;
-}
-
-.shubha-vivaha {
-  font-family: "Noto Serif Kannada", serif;
-  font-size: clamp(1.35rem, 4vw, 1.85rem);
-  font-weight: 700;
-  color: var(--gold-light);
-  margin: 0.2rem 0 0.8rem;
-}
-
-.couple-names {
-  font-family: "Cinzel", serif;
-  font-size: clamp(2rem, 6.5vw, 3.4rem);
-  font-weight: 700;
-  line-height: 1.15;
-  color: var(--white);
-}
-
-.ampersand {
-  display: block;
-  font-family: "Great Vibes", cursive;
-  font-size: clamp(2.4rem, 7vw, 3.6rem);
-  font-weight: 400;
-  color: var(--gold-light);
-  margin: 0.1rem 0;
-}
-
-.gold-divider {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.8rem;
-  margin: 1.1rem auto;
-  color: var(--gold-light);
-}
-
-.gold-divider::before,
-.gold-divider::after {
-  content: "";
-  width: 65px;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--gold-light), transparent);
-}
-
-.wedding-date {
-  font-family: "Cormorant Garamond", serif;
-  font-size: 1.35rem;
-  font-weight: 600;
-  letter-spacing: 0.8px;
-}
-
-.wedding-location {
-  font-size: 0.92rem;
-  color: rgba(251, 246, 236, 0.85);
-}
-
-.hashtag-pill {
-  display: inline-block;
-  margin-top: 0.6rem;
-  padding: 0.2rem 0.9rem;
-  border-radius: 999px;
-  background: rgba(201, 154, 46, 0.2);
-  border: 1px solid rgba(232, 201, 122, 0.5);
-  color: var(--gold-light);
-  font-size: 0.85rem;
-  letter-spacing: 1px;
-}
-
-/* Countdown */
-.countdown {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(62px, 88px));
-  justify-content: center;
-  gap: 0.65rem;
-  margin: 1.6rem auto;
-}
-
-.time-box {
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(232, 201, 122, 0.45);
-  border-radius: 12px;
-  padding: 0.75rem 0.4rem;
-}
-
-.time-box span {
-  display: block;
-  font-family: "Cinzel", serif;
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: var(--gold-light);
-  line-height: 1.1;
-}
-
-.time-box small {
-  font-size: 0.68rem;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  color: rgba(255, 255, 255, 0.82);
-}
-
-/* Buttons */
-.hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.8rem;
-  margin-top: 1.4rem;
-}
-
-.btn {
-  display: inline-block;
-  padding: 0.8rem 1.5rem;
-  border-radius: 999px;
-  font-size: 0.9rem;
-  font-weight: 500;
-  text-decoration: none;
-  cursor: pointer;
-  border: none;
-  transition: transform 0.2s ease, background-color 0.2s ease;
-}
-
-.btn:hover {
-  transform: translateY(-2px);
-}
-
-.btn-gold {
-  background: linear-gradient(135deg, var(--gold), var(--gold-light));
-  color: var(--maroon-deep);
-  font-weight: 600;
-}
-
-.btn-maroon {
-  background: var(--maroon);
-  color: var(--ivory);
-  border: 1px solid var(--gold);
-}
-
-.btn-maroon:hover {
-  background: var(--maroon-deep);
-}
-
-.btn-outline {
-  border: 1px solid var(--gold-light);
-  color: var(--ivory);
-  background: transparent;
-}
-
-.btn-outline-dark {
-  border: 1.5px solid var(--maroon);
-  color: var(--maroon);
-  background: transparent;
-  text-align: center;
-}
-
-.btn-full {
-  width: 100%;
-  font-size: 0.96rem;
-}
-
-/* Sections */
-.section {
-  padding: 4.5rem 1.25rem;
-}
-
-.container {
-  max-width: 1100px;
-  margin: 0 auto;
-}
-
-.container.narrow {
-  max-width: 720px;
-  text-align: center;
-}
-
-.section-header {
-  text-align: center;
-  margin-bottom: 2.4rem;
-}
-
-.section-tag {
-  text-transform: uppercase;
-  letter-spacing: 2.5px;
-  font-size: 0.76rem;
-  font-weight: 600;
-  color: var(--gold);
-  margin-bottom: 0.35rem;
-}
-
-.section-title {
-  font-family: "Cinzel", serif;
-  font-size: clamp(1.75rem, 4.2vw, 2.4rem);
-  color: var(--maroon);
-}
-
-.lead-text {
-  color: var(--text-muted);
-  margin-top: 0.85rem;
-  font-size: 0.98rem;
-}
-
-/* Family Cards */
-.family-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 1.4rem;
-  margin: 2rem 0;
-}
-
-.family-card {
-  background: var(--white);
-  border: 1px solid rgba(201, 154, 46, 0.45);
-  border-radius: var(--radius);
-  padding: 1.8rem 1.4rem;
-  box-shadow: var(--shadow);
-}
-
-.diya-icon {
-  font-size: 1.6rem;
-}
-
-.family-card h3 {
-  font-size: 0.8rem;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  color: var(--gold);
-  margin-top: 0.4rem;
-}
-
-.person-name {
-  font-family: "Cinzel", serif;
-  font-size: 1.4rem;
-  color: var(--maroon);
-  font-weight: 700;
-  margin: 0.35rem 0;
-}
-
-.parents-label {
-  font-size: 0.82rem;
-  font-style: italic;
-  color: var(--text-muted);
-}
-
-.parents-names {
-  font-weight: 500;
-  color: var(--text-dark);
-  margin-top: 0.2rem;
-}
-
-/* Our Story Timeline */
-.story-section {
-  background: rgba(244, 234, 215, 0.55);
-}
-
-.timeline {
-  position: relative;
-  margin-top: 2.2rem;
-  padding-left: 1.6rem;
-  border-left: 2px solid var(--gold);
-  text-align: left;
-}
-
-.timeline-item {
-  position: relative;
-  margin-bottom: 1.8rem;
-}
-
-.timeline-dot {
-  position: absolute;
-  left: -2.08rem;
-  top: 0.3rem;
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  background: var(--maroon);
-  border: 2px solid var(--gold-light);
-}
-
-.timeline-content {
-  background: var(--white);
-  padding: 1.25rem 1.4rem;
-  border-radius: 12px;
-  border: 1px solid rgba(201, 154, 46, 0.3);
-  box-shadow: var(--shadow);
-}
-
-.timeline-date {
-  font-size: 0.76rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  color: var(--gold);
-}
-
-.timeline-content h3 {
-  font-family: "Cinzel", serif;
-  color: var(--maroon);
-  font-size: 1.15rem;
-  margin: 0.25rem 0 0.4rem;
-}
-
-.timeline-content p {
-  font-size: 0.92rem;
-  color: var(--text-muted);
-}
-
-/* Events Grid */
-.events-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-  gap: 1.4rem;
-}
-
-.event-card {
-  background: var(--white);
-  border-radius: var(--radius);
-  padding: 1.8rem 1.5rem;
-  box-shadow: var(--shadow);
-  border: 1px solid rgba(201, 154, 46, 0.35);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.event-card.featured {
-  border: 2px solid var(--gold);
-  background: linear-gradient(180deg, #fffdf8 0%, #fff 100%);
-}
-
-.event-badge {
-  display: inline-block;
-  background: var(--silk);
-  color: var(--maroon);
-  font-size: 0.74rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  padding: 0.25rem 0.75rem;
-  border-radius: 999px;
-  margin-bottom: 0.85rem;
-}
-
-.event-badge.gold {
-  background: var(--maroon);
-  color: var(--gold-light);
-}
-
-.event-card h3 {
-  font-family: "Cinzel", serif;
-  font-size: 1.35rem;
-  color: var(--maroon);
-  margin-bottom: 0.9rem;
-}
-
-.event-details {
-  list-style: none;
-  margin-bottom: 1.4rem;
-  font-size: 0.9rem;
-  color: var(--text-muted);
-}
-
-.event-details li {
-  margin-bottom: 0.45rem;
-}
-
-.event-details strong {
-  color: var(--text-dark);
-}
-
-.btn-map {
-  display: block;
-  text-align: center;
-  background: var(--ivory);
-  color: var(--maroon);
-  border: 1px solid rgba(107, 15, 26, 0.3);
-  padding: 0.65rem 1rem;
-  border-radius: 10px;
-  font-size: 0.88rem;
-  font-weight: 500;
-}
-
-.btn-map:hover {
-  background: var(--maroon);
-  color: var(--ivory);
-}
-
-.btn-map.disabled {
-  opacity: 0.65;
-  cursor: default;
-  pointer-events: none;
-}
-
-/* Travel Card */
-.travel-card {
-  background: var(--maroon-deep);
-  color: var(--ivory);
-  border-radius: 20px;
-  padding: 2.5rem 1.75rem;
-  border: 2px solid var(--gold);
-  box-shadow: var(--shadow);
-}
-
-.travel-card .section-title {
-  color: var(--gold-light);
-}
-
-.travel-intro,
-.travel-footnote {
-  color: rgba(251, 246, 236, 0.88);
-  font-size: 0.94rem;
-  margin-top: 0.9rem;
-}
-
-.travel-dates {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 1rem;
-  margin: 1.6rem 0;
-}
-
-.travel-box {
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(232, 201, 122, 0.45);
-  border-radius: 12px;
-  padding: 1.1rem;
-}
-
-.travel-label {
-  display: block;
-  font-size: 0.8rem;
-  color: rgba(251, 246, 236, 0.82);
-}
-
-.travel-deadline {
-  font-family: "Cinzel", serif;
-  font-size: 1.18rem;
-  font-weight: 700;
-  color: var(--gold-light);
-  margin-top: 0.3rem;
-}
-
-.travel-card .btn-gold {
-  margin-top: 1.4rem;
-}
-
-/* Gallery */
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 1rem;
-}
-
-.gallery-item {
-  position: relative;
-  aspect-ratio: 4 / 5;
-  border-radius: 14px;
-  overflow: hidden;
-  background: var(--silk);
-  border: 1.5px dashed rgba(201, 154, 46, 0.6);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.gallery-item img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  z-index: 2;
-}
-
-.gallery-placeholder {
-  font-size: 0.82rem;
-  color: var(--text-muted);
-  padding: 1rem;
-  text-align: center;
-}
-
-/* RSVP Form */
-.rsvp-form {
-  margin-top: 2rem;
-  background: var(--white);
-  padding: 2rem 1.5rem;
-  border-radius: var(--radius);
-  box-shadow: var(--shadow);
-  border: 1px solid rgba(201, 154, 46, 0.4);
-  text-align: left;
-}
-
-.form-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-}
-
-.form-group {
-  margin-bottom: 1.15rem;
-}
-
-.form-group label {
-  display: block;
-  font-size: 0.85rem;
-  font-weight: 500;
-  color: var(--maroon);
-  margin-bottom: 0.4rem;
-}
-
-.form-group input[type="text"],
-.form-group select,
-.form-group textarea {
-  width: 100%;
-  padding: 0.72rem 0.9rem;
-  border: 1px solid #d9cbb8;
-  border-radius: 10px;
-  font-family: inherit;
-  font-size: 0.93rem;
-  background: var(--ivory);
-  color: var(--text-dark);
-}
-
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus {
-  outline: none;
-  border-color: var(--gold);
-  background: var(--white);
-}
-
-.checkbox-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.55rem;
-}
-
-.check-item {
-  display: flex !important;
-  align-items: center;
-  gap: 0.45rem;
-  font-weight: 400 !important;
-  color: var(--text-dark) !important;
-  font-size: 0.86rem !important;
-  cursor: pointer;
-}
-
-.rsvp-alt {
-  margin-top: 1.1rem;
-  text-align: center;
-}
-
-.rsvp-alt span {
-  display: block;
-  font-size: 0.8rem;
-  color: var(--text-muted);
-  margin-bottom: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-}
-
-/* Contacts */
-.contacts-box {
-  margin-top: 2.2rem;
-}
-
-.contacts-box h3 {
-  font-family: "Cinzel", serif;
-  font-size: 1.1rem;
-  color: var(--maroon);
-  margin-bottom: 0.9rem;
-}
-
-.contact-links {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.85rem;
-}
-
-.contact-pill {
-  text-decoration: none;
-  background: var(--white);
-  color: var(--maroon);
-  border: 1px solid var(--gold);
-  padding: 0.6rem 1.2rem;
-  border-radius: 999px;
-  font-size: 0.9rem;
-  font-weight: 500;
-  box-shadow: var(--shadow);
-}
-
-/* Footer */
-.footer {
-  background: var(--maroon-deep);
-  color: var(--ivory);
-  text-align: center;
-  padding: 3rem 1.25rem 4.5rem;
-  border-top: 3px solid var(--gold);
-}
-
-.footer-kannada {
-  font-family: "Noto Serif Kannada", serif;
-  color: var(--gold-light);
-  font-size: 1.1rem;
-}
-
-.footer-names {
-  font-family: "Cinzel", serif;
-  font-size: 1.6rem;
-  color: var(--white);
-  margin-top: 0.3rem;
-}
-
-.footer-hashtag {
-  color: var(--gold-light);
-  margin-top: 0.3rem;
-  letter-spacing: 1.2px;
-}
-
-.footer-note {
-  margin-top: 0.6rem;
-  font-size: 0.82rem;
-  color: rgba(251, 246, 236, 0.72);
-}
-
-/* Scroll Reveal */
-.fade-in {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
-}
-
-.fade-in.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* Mobile Adjustments */
-@media (max-width: 640px) {
-  .nav-links {
-    gap: 0.65rem;
+// =========================================================
+// 1. FALLING ROYAL GLITTER OVER HERO
+// =========================================================
+(function initGlitter() {
+  const canvas = document.getElementById("glitterCanvas");
+  if (!canvas) return;
+  const ctx = canvas.getContext("2d");
+  let particles = [];
+
+  function resize() {
+    canvas.width = canvas.offsetWidth;
+    canvas.height = canvas.offsetHeight;
   }
 
-  .nav-links a {
-    font-size: 0.78rem;
+  function createParticles() {
+    particles = [];
+    const count = Math.min(65, Math.floor(canvas.width / 18));
+    const colors = ["#FFF8EF", "#EBD0B3", "#BD846D", "#FFFFFF"];
+    for (let i = 0; i < count; i++) {
+      particles.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 2.1 + 0.8,
+        vy: Math.random() * 0.55 + 0.2,
+        vx: (Math.random() - 0.5) * 0.3,
+        alpha: Math.random(),
+        pulse: Math.random() * 0.025 + 0.008,
+        color: colors[Math.floor(Math.random() * colors.length)]
+      });
+    }
   }
 
-  .temple-arch {
-    border-radius: 220px 220px 18px 18px;
-    padding: 2rem 1rem 1.8rem;
+  function animate() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    for (const p of particles) {
+      p.y += p.vy;
+      p.x += p.vx;
+      p.alpha += p.pulse;
+      if (p.alpha > 1 || p.alpha < 0.15) p.pulse *= -1;
+      if (p.y > canvas.height) {
+        p.y = -6;
+        p.x = Math.random() * canvas.width;
+      }
+
+      ctx.save();
+      ctx.globalAlpha = Math.max(0.1, Math.min(1, p.alpha));
+      ctx.fillStyle = p.color;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+    requestAnimationFrame(animate);
   }
 
-  .form-row,
-  .checkbox-grid {
-    grid-template-columns: 1fr;
+  resize();
+  createParticles();
+  animate();
+  window.addEventListener("resize", () => {
+    resize();
+    createParticles();
+  });
+})();
+
+// =========================================================
+// 2. SCRATCH-TO-REVEAL DATE CARD + ROSE PETAL SHOWER
+// =========================================================
+function triggerRosePetals() {
+  const container = document.getElementById("petalContainer");
+  const shades = ["#732C3F", "#A64B62", "#BD846D", "#D99B8C", "#E6B8B8"];
+
+  for (let i = 0; i < 48; i++) {
+    const petal = document.createElement("span");
+    petal.className = "rose-petal";
+    petal.style.left = `${Math.random() * 100}vw`;
+    petal.style.background = shades[Math.floor(Math.random() * shades.length)];
+    petal.style.setProperty("--sway", `${(Math.random() - 0.5) * 140}px`);
+    const duration = 3.2 + Math.random() * 2.6;
+    petal.style.animationDuration = `${duration}s`;
+    petal.style.animationDelay = `${Math.random() * 0.9}s`;
+    container.appendChild(petal);
+
+    setTimeout(() => petal.remove(), (duration + 1.2) * 1000);
   }
 }
+
+(function initScratchCard() {
+  const canvas = document.getElementById("scratchCanvas");
+  const fallbackBtn = document.getElementById("revealFallbackBtn");
+  if (!canvas) return;
+  const ctx = canvas.getContext("2d");
+  let isDrawing = false;
+  let revealed = false;
+
+  // Paint Rose-Gold Foil Cover
+  const grad = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
+  grad.addColorStop(0, "#D6A894");
+  grad.addColorStop(0.5, "#BD846D");
+  grad.addColorStop(1, "#A86F59");
+  ctx.fillStyle = grad;
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+  // Subtle foil text
+  ctx.fillStyle = "#FFF8EF";
+  ctx.font = "italic 16px 'Libre Baskerville', serif";
+  ctx.textAlign = "center";
+  ctx.fillText("Scratch Here to Reveal", canvas.width / 2
