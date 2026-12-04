@@ -510,20 +510,20 @@ setInterval(updateCountdown, 1000);
 // =========================================================
 const albums = {
   traditional: [
-    { src: "images/DSC06957.jpg", caption: "Lost in a story, found in your smile" },
-    { src: "images/DSC07081.jpg", caption: "Hand in hand down the veranda" },
-    { src: "images/DSC07136.jpg", caption: "Little gestures, endless love" },
-    { src: "images/DSC07148.jpg", caption: "That shy, golden-hour laugh" },
-    { src: "images/DSC07153.jpg", caption: "Swept off her feet under marigolds" },
-    { src: "images/DSC07294.jpg", caption: "Warmth, grace & quiet forever" },
-    { src: "images/DSC07316.jpg", caption: "Slow afternoons on the jhoola" }
+    { src: "images/Pre-Wedding_Traditional/DSC06957.jpg", caption: "Lost in a story, found in your smile" },
+    { src: "images/Pre-Wedding_Traditional/DSC07081.jpg", caption: "Hand in hand down the veranda" },
+    { src: "images/Pre-Wedding_Traditional/DSC07136.jpg", caption: "Little gestures, endless love" },
+    { src: "images/Pre-Wedding_Traditional/DSC07148.jpg", caption: "That shy, golden-hour laugh" },
+    { src: "images/Pre-Wedding_Traditional/DSC07153.jpg", caption: "Swept off her feet under marigolds" },
+    { src: "images/Pre-Wedding_Traditional/DSC07294.jpg", caption: "Warmth, grace & quiet forever" },
+    { src: "images/Pre-Wedding_Traditional/DSC07316.jpg", caption: "Slow afternoons on the jhoola" }
   ],
   pottery: [
-    { src: "images/pottery-1.jpg", caption: "Shaping forever, one spin at a time" },
-    { src: "images/pottery-2.jpg", caption: "Clay on our hands, smiles on our faces" },
-    { src: "images/pottery-3.jpg", caption: "Moulded together in love" },
-    { src: "images/pottery-4.jpg", caption: "Messy hands, happy hearts" },
-    { src: "images/pottery-5.jpg", caption: "Our little masterpiece" }
+    { src: "images/Pre-Wedding_pottery-1.jpg", caption: "Shaping forever, one spin at a time" },
+    { src: "images/Pre-Wedding_pottery-2.jpg", caption: "Clay on our hands, smiles on our faces" },
+    { src: "images/Pre-Wedding_pottery-3.jpg", caption: "Moulded together in love" },
+    { src: "images/Pre-Wedding_pottery-4.jpg", caption: "Messy hands, happy hearts" },
+    { src: "images/Pre-Wedding_pottery-5.jpg", caption: "Our little masterpiece" }
   ],
   engagement: [
     { src: "images/engagement-1.jpeg", caption: "The ring & the promise" },
