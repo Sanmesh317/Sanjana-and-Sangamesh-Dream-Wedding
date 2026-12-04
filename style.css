@@ -378,11 +378,12 @@ body.lang-kn .event-title {
 }
 
 .guru-blessing {
-  font-style: italic;
-  font-size: 0.92rem;
+  font-family: "Noto Serif Kannada", serif;
+  font-size: 0.98rem;
+  font-weight: 600;
   color: var(--mulberry);
-  letter-spacing: 0.04em;
-  margin-top: 0.22rem;
+  letter-spacing: 0.02em;
+  margin-top: 0.25rem;
 }
 
 .kannada-title {
@@ -411,7 +412,46 @@ body.lang-kn .event-title {
 }
 
 .family-block {
-  min-width: 220px;
+  min-width: 230px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Individual Portrait Image Boxes for Sanjana & Sangamesh */
+.portrait-box {
+  width: 150px;
+  height: 185px;
+  border-radius: 75px 75px 16px 16px;
+  overflow: hidden;
+  background: var(--blush);
+  border: 1.5px solid rgba(189, 132, 109, 0.55);
+  box-shadow: 0 10px 24px rgba(54, 43, 41, 0.08);
+  margin-bottom: 0.9rem;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portrait-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.portrait-placeholder {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0.75rem;
+  font-size: 0.7rem;
+  font-style: italic;
+  color: var(--muted);
+  line-height: 1.4;
 }
 
 .script-name {
