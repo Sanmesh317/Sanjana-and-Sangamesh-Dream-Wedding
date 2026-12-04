@@ -389,16 +389,17 @@
     </div>
   </section>
 
-  <!-- Our Memories — Stacked Polaroid Cards Gallery -->
+  <!-- Our Memories — 3-Tab Stacked Polaroid Cards Gallery -->
   <section id="gallery" class="section gallery-section">
     <div class="container narrow fade-in">
       <p class="section-eyebrow" data-i18n="gallery_eyebrow">Captured Moments</p>
       <h2 class="section-heading" data-i18n="gallery_heading">Our Memories</h2>
       <p class="section-sub" data-i18n="gallery_sub">Swipe or tap the top card to flip through our favourite moments</p>
 
-      <!-- Album Switcher Pill -->
+      <!-- Album Switcher Pill (3 Tabs) -->
       <div class="album-switcher" role="tablist" aria-label="Photo albums">
-        <button type="button" class="album-tab active" data-album="prewedding" role="tab" aria-selected="true" data-i18n="album_prewedding">Pre-Wedding</button>
+        <button type="button" class="album-tab active" data-album="traditional" role="tab" aria-selected="true" data-i18n="album_traditional">Traditional</button>
+        <button type="button" class="album-tab" data-album="pottery" role="tab" aria-selected="false" data-i18n="album_pottery">Pottery Studio</button>
         <button type="button" class="album-tab" data-album="engagement" role="tab" aria-selected="false" data-i18n="album_engagement">Engagement</button>
       </div>
 
@@ -409,7 +410,7 @@
 
       <div class="stack-controls">
         <button type="button" id="prevCardBtn" class="stack-btn" aria-label="Previous photo">&larr;</button>
-        <span id="stackCounter" class="stack-counter">1 / 5</span>
+        <span id="stackCounter" class="stack-counter">1 / 7</span>
         <button type="button" id="nextCardBtn" class="stack-btn" aria-label="Next photo">&rarr;</button>
         <button type="button" id="expandCardBtn" class="stack-btn expand-btn" aria-label="View full screen" title="View Full Screen">&#9974;</button>
       </div>
