@@ -11,7 +11,6 @@ const translations = {
     bride_name: "Sanjana",
     hero_together: "Together with their families",
     hero_scroll: "Step into our forever",
-    guru_krupa: "Sri Guruchannaveereshwara Krupa",
     blessing_copy: "With the blessings of our beloved Guru, our parents, and elders, we joyfully invite you to celebrate the union of",
     son_of: "Son of",
     daughter_of: "Daughter of",
@@ -106,7 +105,7 @@ const translations = {
     story_heading: "Our Story",
     story1_tag: "First Meeting",
     story1_title: "When Paths Crossed",
-    story1_body: "Add a short memory about how Sangamesh and Sanjana first met or were introduced.",
+    story1_body: "Add a short memory about how Sanjana and Sangamesh first met or were introduced.",
     story2_tag: "The Yes",
     story2_title: "Two Families, One Heart",
     story2_body: "Add a line about the moment you both knew this journey was meant to be.",
@@ -149,7 +148,6 @@ const translations = {
     bride_name: "ಸಂಜನಾ",
     hero_together: "ಕುಟುಂಬದವರೊಂದಿಗೆ",
     hero_scroll: "ನಮ್ಮ ಕಥೆಗೆ ಹೆಜ್ಜೆ ಇಡಿ",
-    guru_krupa: "ಶ್ರೀ ಗುರುಚನ್ನವೀರೇಶ್ವರ ಕೃಪಾ",
     blessing_copy: "ನಮ್ಮ ಪ್ರೀತಿಯ ಗುರುಗಳು, ತಂದೆ-ತಾಯಿಗಳು ಹಾಗೂ ಹಿರಿಯರ ಆಶೀರ್ವಾದದೊಂದಿಗೆ, ಈ ಶುಭ ವಿವಾಹ ಮಹೋತ್ಸವಕ್ಕೆ ತಮ್ಮನ್ನು ಹೃತ್ಪೂರ್ವಕವಾಗಿ ಆಹ್ವಾನಿಸುತ್ತಿದ್ದೇವೆ",
     son_of: "ಪುತ್ರ",
     daughter_of: "ಪುತ್ರಿ",
@@ -244,7 +242,7 @@ const translations = {
     story_heading: "ನಮ್ಮ ಕಥೆ",
     story1_tag: "ಮೊದಲ ಭೇಟಿ",
     story1_title: "ದಾರಿಗಳು ಒಂದಾದ ಕ್ಷಣ",
-    story1_body: "ಸಂಗಮೇಶ್ ಮತ್ತು ಸಂಜನಾ ಮೊದಲ ಬಾರಿ ಭೇಟಿಯಾದ ಸುಂದರ ನೆನಪು.",
+    story1_body: "ಸಂಜನಾ ಮತ್ತು ಸಂಗಮೇಶ್ ಮೊದಲ ಬಾರಿ ಭೇಟಿಯಾದ ಸುಂದರ ನೆನಪು.",
     story2_tag: "ಒಪ್ಪಿಗೆ",
     story2_title: "ಎರಡು ಕುಟುಂಬ, ಒಂದು ಮನಸ್ಸು",
     story2_body: "ಈ ಪಯಣ ಜೀವನಪೂರ್ತಿ ಜೊತೆಯಾಗಿರಲೆಂದು ನಿರ್ಧರಿಸಿದ ಕ್ಷಣ.",
@@ -685,8 +683,8 @@ musicToggle.addEventListener("click", () => {
 document.getElementById("shareBtn").addEventListener("click", async () => {
   const shareUrl = currentLang === "kn" ? `${window.location.origin}${window.location.pathname}?lang=kn` : window.location.href;
   const shareData = {
-    title: "Sangamesh & Sanjana — ಶುಭ ವಿವಾಹ",
-    text: "You're warmly invited to the wedding of Sangamesh & Sanjana! #Sanmesh",
+    title: "Sanjana & Sangamesh — ಶುಭ ವಿವಾಹ",
+    text: "You're warmly invited to the wedding of Sanjana & Sangamesh! #Sanmesh",
     url: shareUrl
   };
   if (navigator.share) {
@@ -722,7 +720,7 @@ document.getElementById("rsvpForm").addEventListener("submit", (e) => {
 
   const events = Array.from(document.querySelectorAll('input[name="eventsAttending"]:checked')).map((el) => el.value);
 
-  let msg = `Namaskara! Wedding RSVP for Sangamesh & Sanjana (#Sanmesh):\n\n`;
+  let msg = `Namaskara! Wedding RSVP for Sanjana & Sangamesh (#Sanmesh):\n\n`;
   msg += `*Name:* ${name}\n`;
   if (contact) msg += `*Contact:* ${contact}\n`;
   msg += `*Response:* ${attendance}\n`;
@@ -741,7 +739,9 @@ document.getElementById("rsvpForm").addEventListener("submit", (e) => {
 const observer = new IntersectionObserver(
   (entries) => {
     entries.forEach((entry) => {
-      if (entry.isIntersecting) entry.target.classList.add("visible");
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+      }
     });
   },
   { threshold: 0.1 }
