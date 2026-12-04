@@ -30,7 +30,7 @@ body {
   line-height: 1.7;
   overflow-x: hidden;
   /* Subtle Fine-Line Sage Jasmine & Eucalyptus Sprigs Pattern */
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%236B7D67' stroke-width='0.75' opacity='0.14'%3E%3Cpath d='M35 160 Q48 115 62 72'/%3E%3Cellipse cx='43' cy='132' rx='5' ry='11' transform='rotate(-32 43 132)'/%3E%3Cellipse cx='55' cy='112' rx='5' ry='11' transform='rotate(30 55 112)'/%3E%3Cellipse cx='49' cy='92' rx='4.5' ry='9.5' transform='rotate(-28 49 92)'/%3E%3Ccircle cx='132' cy='46' r='3.5'/%3E%3Cpath d='M132 32 Q137 39 132 42 Q127 39 132 32 Z'/%3E%3Cpath d='M132 60 Q137 53 132 50 Q127 53 132 60 Z'/%3E%3Cpath d='M118 46 Q125 41 128 46 Q125 51 118 46 Z'/%3E%3Cpath d='M146 46 Q139 41 136 46 Q139 51 146 46 Z'/%3E%3C/g%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%236B7D67' stroke-width='0.75' opacity='0.14'%3E%3Cpath d='M35 160 Q48 115 62 72'/%3E%3Cellipse cx='43' cy='132' rx='5' ry='11' transform='rotate(-32 43 132)'/%3E%3Cellipse cx='55' cy='112' rx='5' ry='11' transform='rotate(30 55 112)'/%3E%3Cellipse cx='49' cy='92' rx='4.5' ry='9.5' transform='rotate(-28 49 92)'/%3E%3Ccircle cx='132' cy='46' r='3.5'/%3E%3Cpath d='M132 32 Q137 39 132 42 Q127 39 132 32 Z'/%3E%3Cpath d='M132 60 Q137 53 132 50 Q127 53 132 60 Z'/%3E%3Cpath d='M118 46 Q125 41 128 46 Q125 51 118 46 Z'/%3E%3Cpath d='M146 46 Q139 41 136 46 Q139 51 146 46 Z'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 /* Kannada Active Typography */
@@ -902,7 +902,10 @@ body.lang-kn .event-title {
 /* ================= STACKED POLAROID GALLERY ================= */
 .album-switcher {
   display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
   align-items: center;
+  gap: 4px;
   background: var(--blush);
   border: 1px solid rgba(189, 132, 109, 0.45);
   border-radius: 999px;
@@ -915,10 +918,10 @@ body.lang-kn .event-title {
   background: transparent;
   color: var(--muted);
   font-family: inherit;
-  font-size: 0.72rem;
+  font-size: 0.68rem;
   text-transform: uppercase;
-  letter-spacing: 0.14em;
-  padding: 0.52rem 1.25rem;
+  letter-spacing: 0.12em;
+  padding: 0.48rem 0.95rem;
   border-radius: 999px;
   cursor: pointer;
   transition: all 0.25s ease;
