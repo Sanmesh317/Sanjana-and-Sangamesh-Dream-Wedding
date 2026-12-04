@@ -99,7 +99,8 @@ const translations = {
     gallery_eyebrow: "Captured Moments",
     gallery_heading: "Our Memories",
     gallery_sub: "Swipe or tap the top card to flip through our favourite moments",
-    album_prewedding: "Pre-Wedding",
+    album_traditional: "Traditional",
+    album_pottery: "Pottery Studio",
     album_engagement: "Engagement",
     story_eyebrow: "How It Began",
     story_heading: "Our Story",
@@ -236,7 +237,8 @@ const translations = {
     gallery_eyebrow: "ಮಧುರ ಕ್ಷಣಗಳು",
     gallery_heading: "ನಮ್ಮ ನೆನಪುಗಳು",
     gallery_sub: "ಮುಂದಿನ ಫೋಟೋ ನೋಡಲು ಕಾರ್ಡ್ ಅನ್ನು ಸ್ವೈಪ್ ಮಾಡಿ ಅಥವಾ ಟ್ಯಾಪ್ ಮಾಡಿ",
-    album_prewedding: "ಪ್ರೀ-ವೆಡ್ಡಿಂಗ್",
+    album_traditional: "ಸಾಂಪ್ರದಾಯಿಕ",
+    album_pottery: "ಪಾಟರಿ ಸ್ಟುಡಿಯೋ",
     album_engagement: "ನಿಶ್ಚಿತಾರ್ಥ",
     story_eyebrow: "ನಮ್ಮ ಪಯಣ",
     story_heading: "ನಮ್ಮ ಕಥೆ",
@@ -504,26 +506,36 @@ updateCountdown();
 setInterval(updateCountdown, 1000);
 
 // =========================================================
-// 5. STACKED POLAROID PHOTO GALLERY (PRE-WEDDING & ENGAGEMENT)
+// 5. STACKED POLAROID PHOTO GALLERY (3 ALBUMS)
 // =========================================================
 const albums = {
-  prewedding: [
-    { src: "images/prewedding-1.jpg", caption: "Golden hour smiles" },
-    { src: "images/prewedding-2.jpg", caption: "Quiet moments together" },
-    { src: "images/prewedding-3.jpg", caption: "Walking into forever" },
-    { src: "images/prewedding-4.jpg", caption: "Laughter & light" },
-    { src: "images/prewedding-5.jpg", caption: "Always & forever" }
+  traditional: [
+    { src: "images/DSC06957.jpg", caption: "Lost in a story, found in your smile" },
+    { src: "images/DSC07081.jpg", caption: "Hand in hand down the veranda" },
+    { src: "images/DSC07136.jpg", caption: "Little gestures, endless love" },
+    { src: "images/DSC07148.jpg", caption: "That shy, golden-hour laugh" },
+    { src: "images/DSC07153.jpg", caption: "Swept off her feet under marigolds" },
+    { src: "images/DSC07294.jpg", caption: "Warmth, grace & quiet forever" },
+    { src: "images/DSC07316.jpg", caption: "Slow afternoons on the jhoola" }
+  ],
+  pottery: [
+    { src: "images/pottery-1.jpg", caption: "Shaping forever, one spin at a time" },
+    { src: "images/pottery-2.jpg", caption: "Clay on our hands, smiles on our faces" },
+    { src: "images/pottery-3.jpg", caption: "Moulded together in love" },
+    { src: "images/pottery-4.jpg", caption: "Messy hands, happy hearts" },
+    { src: "images/pottery-5.jpg", caption: "Our little masterpiece" }
   ],
   engagement: [
-    { src: "images/engagement-1.jpg", caption: "The ring & the promise" },
-    { src: "images/engagement-2.jpg", caption: "Blessed by both families" },
-    { src: "images/engagement-3.jpg", caption: "A joyful beginning" },
-    { src: "images/engagement-4.jpg", caption: "Celebrations & smiles" },
-    { src: "images/engagement-5.jpg", caption: "Officially #Sanmesh" }
+    { src: "images/engagement-1.jpeg", caption: "The ring & the promise" },
+    { src: "images/engagement-2.jpeg", caption: "Blessed by both families" },
+    { src: "images/engagement-3.jpeg", caption: "A joyful beginning" },
+    { src: "images/engagement-4.jpeg", caption: "Celebrations & smiles" },
+    { src: "images/engagement-5.jpeg", caption: "Officially #Sanmesh" },
+    { src: "images/engagement-6.jpeg", caption: "Forever starts here" }
   ]
 };
 
-let activeAlbum = "prewedding";
+let activeAlbum = "traditional";
 let activeIndex = 0;
 
 const photoStack = document.getElementById("photoStack");
@@ -730,7 +742,7 @@ document.getElementById("rsvpForm").addEventListener("submit", (e) => {
   if (song) msg += `*Dance Floor Song:* ${song}\n`;
   if (note) msg += `*Message:* ${note}\n`;
 
-  window.open(`https://wa.me/${target}?text=${encodeURIComponent(msg)}`, "_blank");
+  window.open(`[https://wa.me/$](https://wa.me/$){target}?text=${encodeURIComponent(msg)}`, "_blank");
 });
 
 // =========================================================
