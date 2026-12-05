@@ -5,13 +5,15 @@ const translations = {
   en: {
     nav_events: "Events",
     nav_gallery: "Gallery",
+    nav_camera: "Camera",
     nav_rsvp: "RSVP",
     nav_share: "Share the Love",
     groom_name: "Sangamesh",
     bride_name: "Sanjana",
     hero_together: "Together with their families",
     hero_scroll: "Step into our forever",
-    blessing_copy: "With the blessings of our beloved Guru, our parents, and elders, we joyfully invite you to celebrate the union of",
+    blessing_copy:
+      "With the blessings of our beloved Guru, our parents, and elders, we joyfully invite you to celebrate the union of",
     son_of: "Son of",
     daughter_of: "Daughter of",
     groom_parents: "Smt. Vidyavati & Sri Nagaraj Ainapur",
@@ -45,23 +47,23 @@ const translations = {
     ev1_time: "10:00 AM",
     ev1_venue: "Sangamesh's Home",
     ev1_addr: "Kalaburagi (Gulbarga), Karnataka",
-    ev1_attire: "Ilkal Sarees (Ladies) • Optional (Gents)",
+    ev1_attire: "Ilkal Sarees (Ladies) • Ivory or Pastel Kurtas (Gents)",
     ev1_note: "Celebrate the charm of North Karnataka weaves and warm morning rituals.",
     ev2_date: "Tuesday, 09 February 2027 • Evening",
-    ev2_title: "Mehendi",
+    ev2_title: "The Henna Affair",
     ev2_desc: "Henna patterns, laughter, music, and an evening filled with colour and stories.",
     ev2_time: "5:30 PM onwards",
     ev2_venue: "Sangamesh's Home",
     ev2_addr: "Kalaburagi (Gulbarga), Karnataka",
-    ev2_attire: "Anything other than Green",
+    ev2_attire: "Every Hue Except Green — Let the Bride's Emerald Shine",
     ev2_note: "Come ready for intricate henna, folk tunes, and festive cheer.",
     ev3_date: "Wednesday, 10 February 2027",
-    ev3_title: "Haldi",
+    ev3_title: "The Golden Glow",
     ev3_desc: "A golden splash of turmeric, marigold petals, and joyful blessings under the evening sky.",
     ev3_time: "5:30 PM onwards",
     ev3_venue: "To be announced",
     ev3_addr: "Kalaburagi (Gulbarga), Karnataka",
-    ev3_attire: "Shades of Yellow (for Guests)",
+    ev3_attire: "Shades of Marigold, Mustard & Sunshine Yellow",
     ev3_note: "Come dressed in yellow and ready to be drenched in turmeric and laughter.",
     ev4_date: "Friday, 12 February 2027 • Main Ceremony",
     ev4_title: "Muhurtham",
@@ -69,7 +71,7 @@ const translations = {
     ev4_time: "9:23 AM",
     ev4_venue: "Babalad Math",
     ev4_addr: "GV25+V3F, Bablad, Kalaburagi 585316",
-    ev4_attire: "Traditional Indian Attire",
+    ev4_attire: "Traditional Indian Silks & Festive Ethnic Wear",
     ev4_note: "Your blessings at the auspicious Muhurtham hour mean the world to us.",
     ev5_date: "Friday, 12 February 2027",
     ev5_title: "The Wedding Celebration",
@@ -77,7 +79,7 @@ const translations = {
     ev5_time: "12:30 PM onwards",
     ev5_venue: "Babalad Math",
     ev5_addr: "GV25+V3F, Bablad, Kalaburagi 585316",
-    ev5_attire: "Optional",
+    ev5_attire: "Festive Indian Wear — Silks, Kurtas & Classic Ethnic",
     ev5_note: "Join us for lunch, photos, and heartfelt toasts right after the ceremony.",
     ev6_date: "Sunday, 14 February 2027 • Bengaluru",
     ev6_title: "Evening Soirée",
@@ -85,23 +87,23 @@ const translations = {
     ev6_time: "6:30 PM onwards",
     ev6_venue: "Sapthapadi Palace",
     ev6_addr: "Chord Rd, Rajaji Nagar, Bengaluru 560010",
-    ev6_attire: "Optional",
+    ev6_attire: "Evening Glam — Cocktail, Indo-Western or Rich Festive Wear",
     ev6_note: "Bring your best smile and your favourite dance-floor energy.",
-    travel_eyebrow: "For Our Outstation Guests",
-    travel_heading: "A Gentle Travel Note",
-    travel_copy: "Since train tickets to Kalaburagi (Gulbarga) fill up quickly once reservations open, we kindly request our outstation guests to book their tickets early:",
-    travel_early_lbl: "Attending Haldi & Mehendi",
-    travel_early_date: "Book by 09 December 2026",
-    travel_main_lbl: "Attending Muhurtham & Wedding Only",
-    travel_main_date: "Book by 12 December 2026",
-    travel_sub: "Please share your travel plans in the RSVP below so we can arrange your stay and local transfers comfortably.",
-    travel_cta: "Confirm Attendance & Travel in RSVP ↓",
     gallery_eyebrow: "Captured Moments",
     gallery_heading: "Our Memories",
     gallery_sub: "Swipe or tap the top card to flip through our favourite moments",
     album_traditional: "Traditional",
     album_pottery: "Pottery Studio",
     album_engagement: "Engagement",
+    cam_eyebrow: "Guest Disposable Camera",
+    cam_heading: "Capture the Celebration",
+    cam_copy:
+      "Snap candid moments on your phone and drop them straight into our wedding Drive album — we'd love to see the celebrations through your eyes!",
+    cam_snap_btn: "📷 Take a Photo",
+    cam_pick_btn: "🖼️ Choose from Gallery",
+    cam_upload_btn: "Upload to Wedding Drive",
+    cam_or_drive: "Or upload directly via",
+    cam_drive_link: "Our Shared Google Drive Folder →",
     story_eyebrow: "How It Began",
     story_heading: "Our Story",
     story1_tag: "First Meeting",
@@ -113,6 +115,17 @@ const translations = {
     story3_tag: "February 2027",
     story3_title: "Forever Begins",
     story3_body: "Surrounded by our loved ones in Kalaburagi and Bengaluru, we step into our new chapter.",
+    travel_eyebrow: "For Our Outstation Guests",
+    travel_heading: "A Gentle Travel Note",
+    travel_copy:
+      "Since train tickets to Kalaburagi (Gulbarga) fill up quickly once reservations open, we kindly request our outstation guests to book their tickets early:",
+    travel_early_lbl: "Attending The Golden Glow & The Henna Affair",
+    travel_early_date: "Book by 09 December 2026",
+    travel_main_lbl: "Attending Muhurtham & Wedding Only",
+    travel_main_date: "Book by 12 December 2026",
+    travel_sub:
+      "Please share your travel plans in the RSVP below so we can arrange your stay and local transfers comfortably.",
+    travel_cta: "Confirm Attendance & Travel in RSVP ↓",
     rsvp_intro: "We would love to know if you will be present for the events.",
     rsvp_who: "WHO *",
     rsvp_contact: "EMAIL OR PHONE",
@@ -143,13 +156,15 @@ const translations = {
   kn: {
     nav_events: "ಕಾರ್ಯಕ್ರಮಗಳು",
     nav_gallery: "ನೆನಪುಗಳು",
+    nav_camera: "ಕ್ಯಾಮೆರಾ",
     nav_rsvp: "RSVP",
     nav_share: "ಆಮಂತ್ರಣ ಹಂಚಿ",
     groom_name: "ಸಂಗಮೇಶ್",
     bride_name: "ಸಂಜನಾ",
     hero_together: "ಕುಟುಂಬದವರೊಂದಿಗೆ",
     hero_scroll: "ನಮ್ಮ ಕಥೆಗೆ ಹೆಜ್ಜೆ ಇಡಿ",
-    blessing_copy: "ನಮ್ಮ ಪ್ರೀತಿಯ ಗುರುಗಳು, ತಂದೆ-ತಾಯಿಗಳು ಹಾಗೂ ಹಿರಿಯರ ಆಶೀರ್ವಾದದೊಂದಿಗೆ, ಈ ಶುಭ ವಿವಾಹ ಮಹೋತ್ಸವಕ್ಕೆ ತಮ್ಮನ್ನು ಹೃತ್ಪೂರ್ವಕವಾಗಿ ಆಹ್ವಾನಿಸುತ್ತಿದ್ದೇವೆ",
+    blessing_copy:
+      "ನಮ್ಮ ಪ್ರೀತಿಯ ಗುರುಗಳು, ತಂದೆ-ತಾಯಿಗಳು ಹಾಗೂ ಹಿರಿಯರ ಆಶೀರ್ವಾದದೊಂದಿಗೆ, ಈ ಶುಭ ವಿವಾಹ ಮಹೋತ್ಸವಕ್ಕೆ ತಮ್ಮನ್ನು ಹೃತ್ಪೂರ್ವಕವಾಗಿ ಆಹ್ವಾನಿಸುತ್ತಿದ್ದೇವೆ",
     son_of: "ಪುತ್ರ",
     daughter_of: "ಪುತ್ರಿ",
     groom_parents: "ಶ್ರೀಮತಿ ವಿದ್ಯಾವತಿ ಮತ್ತು ಶ್ರೀ ನಾಗರಾಜ್ ಐನಾಪುರ",
@@ -183,23 +198,23 @@ const translations = {
     ev1_time: "ಬೆಳಿಗ್ಗೆ 10:00",
     ev1_venue: "ಸಂಗಮೇಶ್ ಅವರ ನಿವಾಸ",
     ev1_addr: "ಕಲಬುರಗಿ, ಕರ್ನಾಟಕ",
-    ev1_attire: "ಮಹಿಳೆಯರಿಗೆ ಇಳಕಲ್ ಸೀರೆ • ಪುರುಷರಿಗೆ ಐಚ್ಛಿಕ",
+    ev1_attire: "ಮಹಿಳೆಯರಿಗೆ ಇಳಕಲ್ ಸೀರೆ • ಪುರುಷರಿಗೆ ಐವರಿ ಅಥವಾ ಪೇಸ್ಟಲ್ ಕುರ್ತಾ",
     ev1_note: "ಉತ್ತರ ಕರ್ನಾಟಕದ ಸಾಂಪ್ರದಾಯಿಕ ಸೊಬಗನ್ನು ಒಟ್ಟಾಗಿ ಆಚರಿಸೋಣ.",
     ev2_date: "ಮಂಗಳವಾರ, 09 ಫೆಬ್ರವರಿ 2027 • ಸಂಜೆ",
-    ev2_title: "ಮೆಹಂದಿ",
+    ev2_title: "ಮೆಹಂದಿ — ದಿ ಹೆನ್ನಾ ಅಫೇರ್",
     ev2_desc: "ಮದರಂಗಿ ರಂಗು, ಸಂಗೀತ, ನಗು ಮತ್ತು ಸಂಭ್ರಮದಿಂದ ತುಂಬಿದ ಸುಂದರ ಸಂಜೆ.",
     ev2_time: "ಸಂಜೆ 5:30 ರಿಂದ",
     ev2_venue: "ಸಂಗಮೇಶ್ ಅವರ ನಿವಾಸ",
     ev2_addr: "ಕಲಬುರಗಿ, ಕರ್ನಾಟಕ",
-    ev2_attire: "ಹಸಿರು ಬಣ್ಣವನ್ನು ಹೊರತುಪಡಿಸಿ ಯಾವುದೇ ಬಣ್ಣ",
+    ev2_attire: "ಹಸಿರು ಬಿಟ್ಟು ಉಳಿದೆಲ್ಲಾ ಬಣ್ಣಗಳು — ವಧುವಿನ ಮೆಹಂದಿ ಹಸಿರು ಮಿಂಚಲಿ!",
     ev2_note: "ಮೆಹಂದಿ, ಜಾನಪದ ಹಾಡುಗಳು ಹಾಗೂ ಸಂತಸದ ಕ್ಷಣಗಳಿಗೆ ಸಿದ್ಧರಾಗಿ ಬನ್ನಿ.",
     ev3_date: "ಬುಧವಾರ, 10 ಫೆಬ್ರವರಿ 2027",
-    ev3_title: "ಹಳದಿ",
+    ev3_title: "ಹಳದಿ — ದಿ ಗೋಲ್ಡನ್ ಗ್ಲೋ",
     ev3_desc: "ಅರಿಶಿನದ ಸಿಂಚನ, ಚೆಂಡು ಹೂವುಗಳು ಮತ್ತು ಆಶೀರ್ವಾದಗಳ ಬಂಗಾರದ ಸಂಜೆ.",
     ev3_time: "ಸಂಜೆ 5:30 ರಿಂದ",
     ev3_venue: "ಶೀಘ್ರದಲ್ಲೇ ತಿಳಿಸಲಾಗುವುದು",
     ev3_addr: "ಕಲಬುರಗಿ, ಕರ್ನಾಟಕ",
-    ev3_attire: "ಅತಿಥಿಗಳಿಗೆ ಹಳದಿ ಬಣ್ಣದ ಉಡುಗೆ",
+    ev3_attire: "ಚೆಂಡು ಹೂವು ಹಾಗೂ ಬಂಗಾರದ ಹಳದಿ ಬಣ್ಣದ ಉಡುಗೆ",
     ev3_note: "ಹಳದಿ ಬಣ್ಣದ ಉಡುಗೆಯಲ್ಲಿ ಬಂದು ಅರಿಶಿನದ ಸಂಭ್ರಮದಲ್ಲಿ ಭಾಗಿಯಾಗಿ.",
     ev4_date: "ಶುಕ್ರವಾರ, 12 ಫೆಬ್ರವರಿ 2027 • ಮುಖ್ಯ ಸಮಾರಂಭ",
     ev4_title: "ಮುಹೂರ್ತ",
@@ -207,15 +222,15 @@ const translations = {
     ev4_time: "ಬೆಳಿಗ್ಗೆ 9:23",
     ev4_venue: "ಬಬಲಾದ್ ಮಠ",
     ev4_addr: "GV25+V3F, ಬಬಲಾದ್, ಕಲಬುರಗಿ 585316",
-    ev4_attire: "ಸಾಂಪ್ರದಾಯಿಕ ಭಾರತೀಯ ಉಡುಗೆ",
+    ev4_attire: "ಸಾಂಪ್ರದಾಯಿಕ ಭಾರತೀಯ ರೇಷ್ಮೆ ಹಾಗೂ ಹಬ್ಬದ ಉಡುಗೆ",
     ev4_note: "ಶುಭ ಮುಹೂರ್ತದ ವೇಳೆ ನಿಮ್ಮ ಆಶೀರ್ವಾದವೇ ನಮಗೆ ದೊಡ್ಡ ಉಡುಗೊರೆ.",
     ev5_date: "ಶುಕ್ರವಾರ, 12 ಫೆಬ್ರವರಿ 2027",
-    ev5_title: "ವಿವಾಹ ಮಹೋತ್ಸವ",
+    ev5_title: "ಆರತಕ್ಷತೆ",
     ev5_desc: "ಪ್ರೀತಿಪಾತ್ರರೊಂದಿಗೆ ಭೋಜನ, ಮಾತುಕತೆ ಮತ್ತು ಸಂತಸದ ಸಂಭ್ರಮ.",
     ev5_time: "ಮಧ್ಯಾಹ್ನ 12:30 ರಿಂದ",
     ev5_venue: "ಬಬಲಾದ್ ಮಠ",
     ev5_addr: "GV25+V3F, ಬಬಲಾದ್, ಕಲಬುರಗಿ 585316",
-    ev5_attire: "ಐಚ್ಛಿಕ",
+    ev5_attire: "ಸಾಂಪ್ರದಾಯಿಕ ರೇಷ್ಮೆ ಸೀರೆ, ಕುರ್ತಾ ಹಾಗೂ ಹಬ್ಬದ ಉಡುಗೆ",
     ev5_note: "ಮುಹೂರ್ತದ ನಂತರದ ಭೋಜನ ಹಾಗೂ ಸಂಭ್ರಮದಲ್ಲಿ ಭಾಗಿಯಾಗಿ.",
     ev6_date: "ಭಾನುವಾರ, 14 ಫೆಬ್ರವರಿ 2027 • ಬೆಂಗಳೂರು",
     ev6_title: "ಸಂಜೆಯ ಸಂಭ್ರಮ (Evening Soirée)",
@@ -223,23 +238,23 @@ const translations = {
     ev6_time: "ಸಂಜೆ 6:30 ರಿಂದ",
     ev6_venue: "ಸಪ್ತಪದಿ ಪ್ಯಾಲೇಸ್",
     ev6_addr: "ಕಾರ್ಡ್ ರೋಡ್, ರಾಜಾಜಿನಗರ, ಬೆಂಗಳೂರು 560010",
-    ev6_attire: "ಐಚ್ಛಿಕ",
+    ev6_attire: "ಸಂಜೆಯ ಗ್ಲಾಮ್ — ಇಂಡೋ-ವೆಸ್ಟರ್ನ್, ಕಾಕ್‌ಟೇಲ್ ಅಥವಾ ಗ್ರ್ಯಾಂಡ್ ಎಥ್ನಿಕ್",
     ev6_note: "ನಿಮ್ಮ ಪ್ರೀತಿಯ ಹಾರೈಕೆ ಹಾಗೂ ನಗುವಿನೊಂದಿಗೆ ಬನ್ನಿ.",
-    travel_eyebrow: "ಹೊರಊರಿನ ಅತಿಥಿಗಳಿಗೆ",
-    travel_heading: "ಪ್ರಯಾಣದ ಸೂಚನೆ",
-    travel_copy: "ಕಲಬುರಗಿಗೆ ರೈಲು ಟಿಕೆಟ್‌ಗಳು ಬೇಗನೆ ಭರ್ತಿಯಾಗುವುದರಿಂದ, ಹೊರಊರಿನ ಅತಿಥಿಗಳು ಮುಂಚಿತವಾಗಿಯೇ ಟಿಕೆಟ್ ಕಾಯ್ದಿರಿಸಲು ವಿನಂತಿಸುತ್ತೇವೆ:",
-    travel_early_lbl: "ಹಳದಿ ಮತ್ತು ಮೆಹಂದಿಗೆ ಆಗಮಿಸುವವರು",
-    travel_early_date: "09 ಡಿಸೆಂಬರ್ 2026 ರೊಳಗೆ ಬುಕ್ ಮಾಡಿ",
-    travel_main_lbl: "ಮುಹೂರ್ತ ಮತ್ತು ವಿವಾಹಕ್ಕೆ ಮಾತ್ರ ಆಗಮಿಸುವವರು",
-    travel_main_date: "12 ಡಿಸೆಂಬರ್ 2026 ರೊಳಗೆ ಬುಕ್ ಮಾಡಿ",
-    travel_sub: "ನಿಮ್ಮ ವಸತಿ ಮತ್ತು ಸ್ಥಳೀಯ ಪ್ರಯಾಣದ ವ್ಯವಸ್ಥೆಗಾಗಿ ಕೆಳಗಿನ RSVP ನಲ್ಲಿ ವಿವರ ಹಂಚಿಕೊಳ್ಳಿ.",
-    travel_cta: "RSVP ನಲ್ಲಿ ಹಾಜರಾತಿ ಖಚಿತಪಡಿಸಿ ↓",
     gallery_eyebrow: "ಮಧುರ ಕ್ಷಣಗಳು",
     gallery_heading: "ನಮ್ಮ ನೆನಪುಗಳು",
     gallery_sub: "ಮುಂದಿನ ಫೋಟೋ ನೋಡಲು ಕಾರ್ಡ್ ಅನ್ನು ಸ್ವೈಪ್ ಮಾಡಿ ಅಥವಾ ಟ್ಯಾಪ್ ಮಾಡಿ",
     album_traditional: "ಸಾಂಪ್ರದಾಯಿಕ",
     album_pottery: "ಪಾಟರಿ ಸ್ಟುಡಿಯೋ",
     album_engagement: "ನಿಶ್ಚಿತಾರ್ಥ",
+    cam_eyebrow: "ಅತಿಥಿಗಳ ಡಿಸ್ಪೋಸಬಲ್ ಕ್ಯಾಮೆರಾ",
+    cam_heading: "ಸಂಭ್ರಮದ ಕ್ಷಣಗಳನ್ನು ಸೆರೆಹಿಡಿಯಿರಿ",
+    cam_copy:
+      "ನಿಮ್ಮ ಮೊಬೈಲ್‌ನಲ್ಲಿ ತೆಗೆದ ಸುಂದರ ಫೋಟೋಗಳನ್ನು ನೇರವಾಗಿ ನಮ್ಮ ಮದುವೆಯ ಡ್ರೈವ್ ಆಲ್ಬಮ್‌ಗೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ!",
+    cam_snap_btn: "📷 ಫೋಟೋ ತೆಗೆಯಿರಿ",
+    cam_pick_btn: "🖼️ ಗ್ಯಾಲರಿಯಿಂದ ಆಯ್ಕೆ ಮಾಡಿ",
+    cam_upload_btn: "ಡ್ರೈವ್‌ಗೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+    cam_or_drive: "ಅಥವಾ ನೇರವಾಗಿ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ:",
+    cam_drive_link: "ನಮ್ಮ ಗೂಗಲ್ ಡ್ರೈವ್ ಫೋಲ್ಡರ್ →",
     story_eyebrow: "ನಮ್ಮ ಪಯಣ",
     story_heading: "ನಮ್ಮ ಕಥೆ",
     story1_tag: "ಮೊದಲ ಭೇಟಿ",
@@ -251,6 +266,17 @@ const translations = {
     story3_tag: "ಫೆಬ್ರವರಿ 2027",
     story3_title: "ಹೊಸ ಅಧ್ಯಾಯದ ಆರಂಭ",
     story3_body: "ಕಲಬುರಗಿ ಮತ್ತು ಬೆಂಗಳೂರಿನಲ್ಲಿ ಪ್ರೀತಿಪಾತ್ರರ ನಡುವೆ ನಮ್ಮ ಹೊಸ ಬದುಕಿನ ಆರಂಭ.",
+    travel_eyebrow: "ಹೊರಊರಿನ ಅತಿಥಿಗಳಿಗೆ",
+    travel_heading: "ಪ್ರಯಾಣದ ಸೂಚನೆ",
+    travel_copy:
+      "ಕಲಬುರಗಿಗೆ ರೈಲು ಟಿಕೆಟ್‌ಗಳು ಬೇಗನೆ ಭರ್ತಿಯಾಗುವುದರಿಂದ, ಹೊರಊರಿನ ಅತಿಥಿಗಳು ಮುಂಚಿತವಾಗಿಯೇ ಟಿಕೆಟ್ ಕಾಯ್ದಿರಿಸಲು ವಿನಂತಿಸುತ್ತೇವೆ:",
+    travel_early_lbl: "ಹಳದಿ ಮತ್ತು ಮೆಹಂದಿಗೆ ಆಗಮಿಸುವವರು",
+    travel_early_date: "09 ಡಿಸೆಂಬರ್ 2026 ರೊಳಗೆ ಬುಕ್ ಮಾಡಿ",
+    travel_main_lbl: "ಮುಹೂರ್ತ ಮತ್ತು ಆರತಕ್ಷತೆಗೆ ಮಾತ್ರ ಆಗಮಿಸುವವರು",
+    travel_main_date: "12 ಡಿಸೆಂಬರ್ 2026 ರೊಳಗೆ ಬುಕ್ ಮಾಡಿ",
+    travel_sub:
+      "ನಿಮ್ಮ ವಸತಿ ಮತ್ತು ಸ್ಥಳೀಯ ಪ್ರಯಾಣದ ವ್ಯವಸ್ಥೆಗಾಗಿ ಕೆಳಗಿನ RSVP ನಲ್ಲಿ ವಿವರ ಹಂಚಿಕೊಳ್ಳಿ.",
+    travel_cta: "RSVP ನಲ್ಲಿ ಹಾಜರಾತಿ ಖಚಿತಪಡಿಸಿ ↓",
     rsvp_intro: "ನೀವು ಯಾವ ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ಆಗಮಿಸುವಿರಿ ಎಂದು ತಿಳಿಸಿ.",
     rsvp_who: "ನಿಮ್ಮ ಹೆಸರು *",
     rsvp_contact: "ಇಮೇಲ್ ಅಥವಾ ಫೋನ್",
@@ -259,7 +285,7 @@ const translations = {
     tile_ev1_date: "ಮಂಗಳವಾರ, 9 ಫೆಬ್ರವರಿ (ಬೆಳಿಗ್ಗೆ)",
     tile_ev2_date: "ಮಂಗಳವಾರ, 9 ಫೆಬ್ರವರಿ (ಸಂಜೆ)",
     tile_ev3_date: "ಬುಧವಾರ, 10 ಫೆಬ್ರವರಿ",
-    tile_ev4_title: "ಮುಹೂರ್ತ ಮತ್ತು ವಿವಾಹ",
+    tile_ev4_title: "ಮುಹೂರ್ತ ಮತ್ತು ಆರತಕ್ಷತೆ",
     tile_ev4_date: "ಶುಕ್ರವಾರ, 12 ಫೆಬ್ರವರಿ",
     tile_ev6_date: "ಭಾನುವಾರ, 14 ಫೆಬ್ರವರಿ • ಬೆಂಗಳೂರು",
     rsvp_travel: "ಹೊರಊರಿನ ಪ್ರಯಾಣ / ರೈಲು ಬುಕಿಂಗ್",
@@ -282,20 +308,56 @@ const translations = {
 
 const dressDetails = {
   en: {
-    ev1: { title: "Bale Shastra — Dress Code", body: "Traditional Ilkal Sarees for the ladies; optional coordinated traditional attire for the gents." },
-    ev2: { title: "Mehendi — Dress Code", body: "Anything other than Green! Pick vibrant pinks, peaches, yellows, pastels, or jewel tones so the bride's mehendi greens shine." },
-    ev3: { title: "Haldi — Dress Code", body: "Shades of Yellow for all guests — mustard, marigold, lemon, or pastel yellow in comfortable fabrics ready for turmeric." },
-    ev4: { title: "Muhurtham — Dress Code", body: "Traditional Indian silk sarees, kurtas, and festive wear." },
-    ev5: { title: "The Wedding Celebration — Dress Code", body: "Optional — wear whatever makes you feel festive and comfortable." },
-    ev6: { title: "Evening Soirée — Dress Code", body: "Optional — evening festive, cocktail, or traditional attire." }
+    ev1: {
+      title: "Bale Shastra — Dress Code",
+      body: "Traditional Ilkal Sarees for the ladies; crisp ivory, cream, or pastel kurtas and traditional wear for the gents."
+    },
+    ev2: {
+      title: "The Henna Affair — Dress Code",
+      body: "Every hue except green — let the bride's emerald shine! Pick vibrant pinks, peaches, florals, pastels, or jewel tones."
+    },
+    ev3: {
+      title: "The Golden Glow — Dress Code",
+      body: "Shades of marigold, mustard, lemon, or sunshine yellow in comfortable fabrics ready for turmeric and laughter."
+    },
+    ev4: {
+      title: "Muhurtham — Dress Code",
+      body: "Traditional Indian silk sarees, kurtas, panche/veshti, and festive ethnic wear."
+    },
+    ev5: {
+      title: "The Wedding Celebration — Dress Code",
+      body: "Festive Indian wear — silk sarees, elegant kurtas, lehengas, and classic traditional silhouettes."
+    },
+    ev6: {
+      title: "Evening Soirée — Dress Code",
+      body: "Evening glam — cocktail outfits, Indo-Western ensembles, sharp suits, or rich festive wear."
+    }
   },
   kn: {
-    ev1: { title: "ಬಳೆ ಶಾಸ್ತ್ರ — ಉಡುಗೆ", body: "ಮಹಿಳೆಯರಿಗೆ ಸಾಂಪ್ರದಾಯಿಕ ಇಳಕಲ್ ಸೀರೆ; ಪುರುಷರಿಗೆ ಐಚ್ಛಿಕ ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಗೆ." },
-    ev2: { title: "ಮೆಹಂದಿ — ಉಡುಗೆ", body: "ಹಸಿರು ಬಣ್ಣವನ್ನು ಹೊರತುಪಡಿಸಿ ಬೇರೆ ಯಾವುದೇ ಬಣ್ಣದ ಸುಂದರ ಉಡುಗೆ ಧರಿಸಿ." },
-    ev3: { title: "ಹಳದಿ — ಉಡುಗೆ", body: "ಎಲ್ಲಾ ಅತಿಥಿಗಳಿಗೆ ಹಳದಿ ಬಣ್ಣದ ಉಡುಗೆ — ಅರಿಶಿನದ ಸಂಭ್ರಮಕ್ಕೆ ಸೂಕ್ತವಾದ ಆರಾಮದಾಯಕ ಉಡುಗೆ." },
-    ev4: { title: "ಮುಹೂರ್ತ — ಉಡುಗೆ", body: "ಸಾಂಪ್ರದಾಯಿಕ ಭಾರತೀಯ ರೇಷ್ಮೆ ಸೀರೆ, ಕುರ್ತಾ ಮತ್ತು ಹಬ್ಬದ ಉಡುಗೆ." },
-    ev5: { title: "ವಿವಾಹ ಮಹೋತ್ಸವ — ಉಡುಗೆ", body: "ಐಚ್ಛಿಕ — ನಿಮಗೆ ಆರಾಮದಾಯಕ ಹಾಗೂ ಸಂಭ್ರಮದ ಉಡುಗೆ." },
-    ev6: { title: "ಸಂಜೆಯ ಸಂಭ್ರಮ — ಉಡುಗೆ", body: "ಐಚ್ಛಿಕ — ಸಂಜೆಯ ಪಾರ್ಟಿ ಅಥವಾ ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಗೆ." }
+    ev1: {
+      title: "ಬಳೆ ಶಾಸ್ತ್ರ — ಉಡುಗೆ",
+      body: "ಮಹಿಳೆಯರಿಗೆ ಸಾಂಪ್ರದಾಯಿಕ ಇಳಕಲ್ ಸೀರೆ; ಪುರುಷರಿಗೆ ಐವರಿ, ಕ್ರೀಮ್ ಅಥವಾ ಪೇಸ್ಟಲ್ ಬಣ್ಣದ ಕುರ್ತಾ ಹಾಗೂ ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಗೆ."
+    },
+    ev2: {
+      title: "ಮೆಹಂದಿ — ಉಡುಗೆ",
+      body: "ಹಸಿರು ಬಣ್ಣವನ್ನು ಹೊರತುಪಡಿಸಿ ಗುಲಾಬಿ, ಪೀಚ್, ಪೇಸ್ಟಲ್ ಅಥವಾ ಹೂವಿನ ವಿನ್ಯಾಸದ ಯಾವುದೇ ಸುಂದರ ಉಡುಗೆ ಧರಿಸಿ — ವಧುವಿನ ಮೆಹಂದಿ ಹಸಿರು ಮಿಂಚಲಿ!"
+    },
+    ev3: {
+      title: "ಹಳದಿ — ಉಡುಗೆ",
+      body: "ಎಲ್ಲಾ ಅತಿಥಿಗಳಿಗೆ ಚೆಂಡು ಹೂವು ಹಾಗೂ ಬಂಗಾರದ ಹಳದಿ ಬಣ್ಣದ ಆರಾಮದಾಯಕ ಉಡುಗೆ."
+    },
+    ev4: {
+      title: "ಮುಹೂರ್ತ — ಉಡುಗೆ",
+      body: "ಸಾಂಪ್ರದಾಯಿಕ ಭಾರತೀಯ ರೇಷ್ಮೆ ಸೀರೆ, ಕುರ್ತಾ, ಪಂಚೆ ಮತ್ತು ಹಬ್ಬದ ಉಡುಗೆ."
+    },
+    ev5: {
+      title: "ಆರತಕ್ಷತೆ — ಉಡುಗೆ",
+      body: "ಸಾಂಪ್ರದಾಯಿಕ ರೇಷ್ಮೆ ಸೀರೆ, ಕುರ್ತಾ ಹಾಗೂ ಹಬ್ಬದ ಭಾರತೀಯ ಉಡುಗೆ."
+    },
+    ev6: {
+      title: "ಸಂಜೆಯ ಸಂಭ್ರಮ — ಉಡುಗೆ",
+      body: "ಸಂಜೆಯ ಗ್ಲಾಮ್ — ಇಂಡೋ-ವೆಸ್ಟರ್ನ್, ಕಾಕ್‌ಟೇಲ್, ಸೂಟ್ ಅಥವಾ ಗ್ರ್ಯಾಂಡ್ ಎಥ್ನಿಕ್ ಉಡುಗೆ."
+    }
   }
 };
 
@@ -377,49 +439,65 @@ if (glitterCanvas) {
 }
 
 // =========================================================
-// 3. SCRATCH CARD + FLOWER CONFETTI BURST
+// 3. SCRATCH CARD + AESTHETIC LIGHT-PINK MINI HEART BLOOM
 // =========================================================
 const scratchCanvas = document.getElementById("scratchCanvas");
+const scratchCard = document.getElementById("scratchCard");
 const revealFallbackBtn = document.getElementById("revealFallbackBtn");
 let hasRevealed = false;
 
-function launchFlowerConfetti() {
+function launchHeartBloom() {
   const container = document.getElementById("petalContainer");
-  const flowerColors = [
-    { petal: "#732C3F", center: "#F6D58E" }, // Deep Mulberry
-    { petal: "#BD846D", center: "#FFF8EF" }, // Rose Gold
-    { petal: "#E6B8B8", center: "#BD846D" }, // Blush Rose
-    { petal: "#E8C05A", center: "#732C3F" }, // Soft Marigold
-    { petal: "#FFFFFF", center: "#E8C05A" }, // Jasmine (Mallige)
-    { petal: "#8CA087", center: "#FFF8EF" }  // Soft Sage Blossom
+  const rect = scratchCard
+    ? scratchCard.getBoundingClientRect()
+    : { left: window.innerWidth / 2, top: window.innerHeight / 2, width: 0, height: 0 };
+
+  const originX = rect.left + rect.width / 2;
+  const originY = rect.top + rect.height / 2;
+
+  const pinkShades = [
+    "#FADADD", // Soft Blush Pink
+    "#F8C8DC", // Pastel Rose Pink
+    "#F4B6C2", // Petal Pink
+    "#FCE1E4", // Whisper Pink
+    "#F2A6B8"  // Warm Light Pink
   ];
 
-  for (let i = 0; i < 42; i++) {
-    const color = flowerColors[Math.floor(Math.random() * flowerColors.length)];
-    const size = Math.floor(Math.random() * 14) + 16;
+  for (let i = 0; i < 44; i++) {
+    const shade = pinkShades[Math.floor(Math.random() * pinkShades.length)];
+    const size = Math.floor(Math.random() * 9) + 10; // Delicate mini hearts (10px - 18px)
     const wrapper = document.createElement("div");
-    wrapper.className = "flower-confetti";
-    wrapper.style.left = `${Math.random() * 98}vw`;
+    wrapper.className = "heart-confetti";
+
+    // Radial upward bloom from the scratch card
+    const angle = (-Math.PI * 0.92) + Math.random() * (Math.PI * 0.84); // Mostly upward arc
+    const spread = 90 + Math.random() * 210;
+    const midX = Math.cos(angle) * (spread * 0.65);
+    const midY = Math.sin(angle) * (spread * 0.65) - 25;
+    const endX = midX + (Math.random() - 0.5) * 90;
+    const endY = midY - (80 + Math.random() * 140);
+    const rot = `${(Math.random() - 0.5) * 48}deg`;
+
+    wrapper.style.left = `${originX + (Math.random() - 0.5) * (rect.width * 0.65)}px`;
+    wrapper.style.top = `${originY + (Math.random() - 0.5) * (rect.height * 0.45)}px`;
     wrapper.style.width = `${size}px`;
     wrapper.style.height = `${size}px`;
-    wrapper.style.setProperty("--sway", `${(Math.random() - 0.5) * 90}px`);
-    wrapper.style.animationDuration = `${Math.random() * 2.4 + 3.2}s`;
-    wrapper.style.animationDelay = `${Math.random() * 0.9}s`;
+    wrapper.style.setProperty("--mid-x", `${midX}px`);
+    wrapper.style.setProperty("--mid-y", `${midY}px`);
+    wrapper.style.setProperty("--end-x", `${endX}px`);
+    wrapper.style.setProperty("--end-y", `${endY}px`);
+    wrapper.style.setProperty("--rot", rot);
+    wrapper.style.animationDuration = `${2.2 + Math.random() * 1.6}s`;
+    wrapper.style.animationDelay = `${Math.random() * 0.35}s`;
 
     wrapper.innerHTML = `
-      <svg viewBox="0 0 32 32" width="${size}" height="${size}" fill="none">
-        <ellipse cx="16" cy="7.5" rx="4.2" ry="6.2" fill="${color.petal}" opacity="0.92"/>
-        <ellipse cx="16" cy="24.5" rx="4.2" ry="6.2" fill="${color.petal}" opacity="0.92"/>
-        <ellipse cx="7.5" cy="16" rx="6.2" ry="4.2" fill="${color.petal}" opacity="0.92"/>
-        <ellipse cx="24.5" cy="16" rx="6.2" ry="4.2" fill="${color.petal}" opacity="0.92"/>
-        <ellipse cx="10" cy="10" rx="4" ry="5.5" transform="rotate(-45 10 10)" fill="${color.petal}" opacity="0.82"/>
-        <ellipse cx="22" cy="22" rx="4" ry="5.5" transform="rotate(-45 22 22)" fill="${color.petal}" opacity="0.82"/>
-        <circle cx="16" cy="16" r="3.6" fill="${color.center}"/>
+      <svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="${shade}">
+        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
       </svg>
     `;
 
     container.appendChild(wrapper);
-    setTimeout(() => wrapper.remove(), 6800);
+    setTimeout(() => wrapper.remove(), 4300);
   }
 }
 
@@ -428,7 +506,7 @@ function completeScratchReveal() {
   hasRevealed = true;
   scratchCanvas.classList.add("revealed");
   if (revealFallbackBtn) revealFallbackBtn.style.display = "none";
-  launchFlowerConfetti();
+  launchHeartBloom();
 }
 
 if (scratchCanvas) {
@@ -436,7 +514,6 @@ if (scratchCanvas) {
   const w = scratchCanvas.width;
   const h = scratchCanvas.height;
 
-  // Rose-gold shimmer foil gradient
   const grad = sCtx.createLinearGradient(0, 0, w, h);
   grad.addColorStop(0, "#D7A691");
   grad.addColorStop(0.5, "#BD846D");
@@ -444,8 +521,7 @@ if (scratchCanvas) {
   sCtx.fillStyle = grad;
   sCtx.fillRect(0, 0, w, h);
 
-  // Foil text prompt
-  sCtx.fillStyle = "rgba(255, 248, 239, 0.9)";
+  sCtx.fillStyle = "rgba(255, 248, 239, 0.92)";
   sCtx.font = "italic 16px 'Libre Baskerville', serif";
   sCtx.textAlign = "center";
   sCtx.fillText("Scratch Here ✦", w / 2, h / 2 + 5);
@@ -506,7 +582,7 @@ updateCountdown();
 setInterval(updateCountdown, 1000);
 
 // =========================================================
-// 5. STACKED POLAROID PHOTO GALLERY (3 ALBUMS)
+// 5. ZERO-LAG STACKED POLAROID PHOTO GALLERY (3 ALBUMS)
 // =========================================================
 const albums = {
   traditional: [
@@ -535,57 +611,108 @@ const albums = {
   ]
 };
 
+// Preload all album images silently so transitions never stutter
+Object.values(albums).flat().forEach((item) => {
+  const img = new Image();
+  img.decoding = "async";
+  img.src = item.src;
+});
+
 let activeAlbum = "traditional";
 let activeIndex = 0;
+let cardNodes = [];
+let isAnimatingCard = false;
 
 const photoStack = document.getElementById("photoStack");
 const stackCounter = document.getElementById("stackCounter");
 
-function renderStack() {
+function buildAlbumCards() {
   const list = albums[activeAlbum];
   photoStack.innerHTML = "";
-  const total = list.length;
-  stackCounter.textContent = `${activeIndex + 1} / ${total}`;
+  cardNodes = [];
 
-  // Render back-to-front so activeIndex is on top
-  for (let offset = total - 1; offset >= 0; offset--) {
-    const idx = (activeIndex + offset) % total;
-    const item = list[idx];
+  list.forEach((item, index) => {
     const card = document.createElement("div");
     card.className = "polaroid-card";
-
-    const angle = offset === 0 ? 0 : offset % 2 === 1 ? -3.5 * Math.min(offset, 2) : 3.2 * Math.min(offset, 2);
-    const scale = 1 - Math.min(offset, 3) * 0.04;
-    const shiftY = Math.min(offset, 3) * 6;
-    card.style.transform = `translateY(${shiftY}px) scale(${scale}) rotate(${angle}deg)`;
-    card.style.zIndex = total - offset;
-    card.style.opacity = offset > 3 ? 0 : 1;
-
+    card.dataset.index = index;
     card.innerHTML = `
       <div class="polaroid-frame">
-        <img src="${item.src}" alt="${item.caption}" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+        <img src="${item.src}" alt="${item.caption}" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
         <span class="polaroid-placeholder" style="display:none;">Upload ${item.src}</span>
       </div>
       <p class="polaroid-caption">${item.caption}</p>
     `;
-
-    if (offset === 0) {
-      attachCardSwipe(card);
-    }
-
+    attachCardSwipe(card);
     photoStack.appendChild(card);
-  }
+    cardNodes.push(card);
+  });
+
+  updateStackLayout();
+}
+
+function updateStackLayout() {
+  const total = cardNodes.length;
+  stackCounter.textContent = `${activeIndex + 1} / ${total}`;
+
+  cardNodes.forEach((card, idx) => {
+    const offset = (idx - activeIndex + total) % total;
+    const angle = offset === 0 ? 0 : offset % 2 === 1 ? -3.5 * Math.min(offset, 2) : 3.2 * Math.min(offset, 2);
+    const scale = 1 - Math.min(offset, 3) * 0.04;
+    const shiftY = Math.min(offset, 3) * 6;
+
+    card.classList.remove("swiping-left", "swiping-right");
+    card.style.zIndex = total - offset;
+    card.style.opacity = offset > 3 ? 0 : 1;
+    card.style.pointerEvents = offset === 0 ? "auto" : "none";
+    card.style.transform = `translate3d(0, ${shiftY}px, 0) scale(${scale}) rotate(${angle}deg)`;
+  });
 }
 
 function cycleCard(direction = 1) {
-  const topCard = photoStack.lastElementChild;
-  if (topCard) {
-    topCard.classList.add(direction > 0 ? "swiping-left" : "swiping-right");
-  }
+  if (isAnimatingCard || cardNodes.length <= 1) return;
+  isAnimatingCard = true;
+
+  const outgoingCard = cardNodes[activeIndex];
+  const total = cardNodes.length;
+  const nextIndex = (activeIndex + direction + total) % total;
+
+  // Immediately promote the next card visually while the outgoing card swipes away
+  outgoingCard.classList.add(direction > 0 ? "swiping-left" : "swiping-right");
+  outgoingCard.style.pointerEvents = "none";
+
+  activeIndex = nextIndex;
+  stackCounter.textContent = `${activeIndex + 1} / ${total}`;
+
+  // Move underlying cards forward immediately so there is zero pause
+  cardNodes.forEach((card, idx) => {
+    if (card === outgoingCard) return;
+    const offset = (idx - activeIndex + total) % total;
+    const angle = offset === 0 ? 0 : offset % 2 === 1 ? -3.5 * Math.min(offset, 2) : 3.2 * Math.min(offset, 2);
+    const scale = 1 - Math.min(offset, 3) * 0.04;
+    const shiftY = Math.min(offset, 3) * 6;
+    card.style.zIndex = total - offset;
+    card.style.opacity = offset > 3 ? 0 : 1;
+    card.style.pointerEvents = offset === 0 ? "auto" : "none";
+    card.style.transform = `translate3d(0, ${shiftY}px, 0) scale(${scale}) rotate(${angle}deg)`;
+  });
+
   setTimeout(() => {
-    const len = albums[activeAlbum].length;
-    activeIndex = (activeIndex + direction + len) % len;
-    renderStack();
+    // Snap outgoing card quietly to the back of the stack without recreating DOM
+    outgoingCard.style.transition = "none";
+    outgoingCard.classList.remove("swiping-left", "swiping-right");
+    const backOffset = (Number(outgoingCard.dataset.index) - activeIndex + total) % total;
+    const angle = backOffset % 2 === 1 ? -3.5 * Math.min(backOffset, 2) : 3.2 * Math.min(backOffset, 2);
+    const scale = 1 - Math.min(backOffset, 3) * 0.04;
+    const shiftY = Math.min(backOffset, 3) * 6;
+    outgoingCard.style.zIndex = total - backOffset;
+    outgoingCard.style.opacity = backOffset > 3 ? 0 : 1;
+    outgoingCard.style.transform = `translate3d(0, ${shiftY}px, 0) scale(${scale}) rotate(${angle}deg)`;
+
+    // Re-enable smooth transitions on next frame
+    requestAnimationFrame(() => {
+      outgoingCard.style.transition = "";
+      isAnimatingCard = false;
+    });
   }, 240);
 }
 
@@ -622,14 +749,14 @@ document.querySelectorAll(".album-tab").forEach((tab) => {
     tab.setAttribute("aria-selected", "true");
     activeAlbum = tab.dataset.album;
     activeIndex = 0;
-    renderStack();
+    isAnimatingCard = false;
+    buildAlbumCards();
   });
 });
 
 document.getElementById("prevCardBtn").addEventListener("click", () => cycleCard(-1));
 document.getElementById("nextCardBtn").addEventListener("click", () => cycleCard(1));
 
-// Lightbox for top photo
 const lightboxModal = document.getElementById("lightboxModal");
 const lightboxImg = document.getElementById("lightboxImg");
 const lightboxCaption = document.getElementById("lightboxCaption");
@@ -646,10 +773,105 @@ lightboxModal.addEventListener("click", (e) => {
   if (e.target === lightboxModal) lightboxModal.hidden = true;
 });
 
-renderStack();
+buildAlbumCards();
 
 // =========================================================
-// 6. DRESS CODE MODAL
+// 6. DISPOSABLE CAMERA — DIRECT UPLOAD TO GOOGLE DRIVE
+// =========================================================
+// EDIT: Paste your deployed Google Apps Script Web App URL below:
+const DRIVE_UPLOAD_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzNiBk-sg4VEPSICHTfwkYt8k0APwU-DC9TEci0Ow4vpTHhoAQiP1zz7CHA6E_jBwQRFw/exec";
+
+const cameraCaptureInput = document.getElementById("cameraCaptureInput");
+const galleryPickerInput = document.getElementById("galleryPickerInput");
+const cameraPreviewBox = document.getElementById("cameraPreviewBox");
+const cameraThumbs = document.getElementById("cameraThumbs");
+const uploadPhotosBtn = document.getElementById("uploadPhotosBtn");
+const cameraGuestName = document.getElementById("cameraGuestName");
+const cameraStatus = document.getElementById("cameraStatus");
+
+let selectedCameraFiles = [];
+
+function handleCameraFiles(fileList) {
+  const files = Array.from(fileList || []).filter((f) => f.type.startsWith("image/"));
+  if (!files.length) return;
+
+  selectedCameraFiles = files;
+  cameraThumbs.innerHTML = "";
+
+  files.forEach((file) => {
+    const img = document.createElement("img");
+    img.src = URL.createObjectURL(file);
+    img.alt = "Selected wedding snapshot";
+    cameraThumbs.appendChild(img);
+  });
+
+  cameraStatus.textContent = `${files.length} photo${files.length > 1 ? "s" : ""} ready to develop!`;
+  cameraPreviewBox.hidden = false;
+}
+
+if (cameraCaptureInput) {
+  cameraCaptureInput.addEventListener("change", (e) => handleCameraFiles(e.target.files));
+}
+if (galleryPickerInput) {
+  galleryPickerInput.addEventListener("change", (e) => handleCameraFiles(e.target.files));
+}
+
+function fileToBase64(file) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(reader.result.split(",")[1]);
+    reader.onerror = reject;
+    reader.readAsDataURL(file);
+  });
+}
+
+if (uploadPhotosBtn) {
+  uploadPhotosBtn.addEventListener("click", async () => {
+    if (!selectedCameraFiles.length) return;
+
+    if (!DRIVE_UPLOAD_SCRIPT_URL) {
+      cameraStatus.textContent =
+        "Direct upload endpoint not configured yet — opening our shared Google Drive folder instead!";
+      const fallbackUrl = document.getElementById("directDriveLink").href;
+      window.open(fallbackUrl, "_blank", "noopener,noreferrer");
+      return;
+    }
+
+    uploadPhotosBtn.disabled = true;
+    const guestTag = (cameraGuestName.value.trim() || "Guest").replace(/[^a-zA-Z0-9_-]/g, "_");
+    cameraStatus.textContent = "Developing & uploading your photos to our Drive...";
+
+    try {
+      for (let i = 0; i < selectedCameraFiles.length; i++) {
+        const file = selectedCameraFiles[i];
+        const base64 = await fileToBase64(file);
+        const filename = `${guestTag}_${Date.now()}_${i + 1}.jpg`;
+
+        await fetch(DRIVE_UPLOAD_SCRIPT_URL, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain" },
+          body: JSON.stringify({
+            filename,
+            mimeType: file.type || "image/jpeg",
+            data: base64
+          })
+        });
+      }
+
+      cameraStatus.textContent = "Uploaded! Thank you for capturing a memory for #Sanmesh ♥";
+      selectedCameraFiles = [];
+      cameraThumbs.innerHTML = "";
+    } catch (err) {
+      cameraStatus.textContent = "Upload paused — please try again or use the direct Drive link below.";
+    } finally {
+      uploadPhotosBtn.disabled = false;
+    }
+  });
+}
+
+// =========================================================
+// 7. DRESS CODE MODAL
 // =========================================================
 const dressModal = document.getElementById("dressModal");
 const dressModalTitle = document.getElementById("dressModalTitle");
@@ -671,7 +893,7 @@ dressModal.addEventListener("click", (e) => {
 });
 
 // =========================================================
-// 7. MUSIC TOGGLE & SHARE BUTTON
+// 8. MUSIC TOGGLE & SHARE BUTTON
 // =========================================================
 const bgMusic = document.getElementById("bgMusic");
 const musicToggle = document.getElementById("musicToggle");
@@ -679,12 +901,15 @@ let isPlaying = false;
 
 musicToggle.addEventListener("click", () => {
   if (!isPlaying) {
-    bgMusic.play().then(() => {
-      isPlaying = true;
-      musicToggle.classList.add("playing");
-    }).catch(() => {
-      alert("Upload your flute track to audio/flute.mp3 to enable background music.");
-    });
+    bgMusic
+      .play()
+      .then(() => {
+        isPlaying = true;
+        musicToggle.classList.add("playing");
+      })
+      .catch(() => {
+        alert("Upload your flute track to audio/flute.mp3 to enable background music.");
+      });
   } else {
     bgMusic.pause();
     isPlaying = false;
@@ -693,14 +918,21 @@ musicToggle.addEventListener("click", () => {
 });
 
 document.getElementById("shareBtn").addEventListener("click", async () => {
-  const shareUrl = currentLang === "kn" ? `${window.location.origin}${window.location.pathname}?lang=kn` : window.location.href;
+  const shareUrl =
+    currentLang === "kn"
+      ? `${window.location.origin}${window.location.pathname}?lang=kn`
+      : window.location.href;
+
   const shareData = {
     title: "Sanjana & Sangamesh — ಶುಭ ವಿವಾಹ",
     text: "You're warmly invited to the wedding of Sanjana & Sangamesh! #Sanmesh",
     url: shareUrl
   };
+
   if (navigator.share) {
-    try { await navigator.share(shareData); } catch (_) {}
+    try {
+      await navigator.share(shareData);
+    } catch (_) {}
   } else {
     navigator.clipboard.writeText(shareUrl);
     alert("Invitation link copied!");
@@ -708,7 +940,7 @@ document.getElementById("shareBtn").addEventListener("click", async () => {
 });
 
 // =========================================================
-// 8. INTERACTIVE RSVP (WAX SEALS + WHATSAPP)
+// 9. INTERACTIVE RSVP (WAX SEALS + WHATSAPP)
 // =========================================================
 const attendanceInput = document.getElementById("attendanceValue");
 document.querySelectorAll(".seal-card").forEach((card) => {
@@ -730,7 +962,9 @@ document.getElementById("rsvpForm").addEventListener("submit", (e) => {
   const attendance = attendanceInput.value;
   const target = document.getElementById("whatsappTarget").value;
 
-  const events = Array.from(document.querySelectorAll('input[name="eventsAttending"]:checked')).map((el) => el.value);
+  const events = Array.from(document.querySelectorAll('input[name="eventsAttending"]:checked')).map(
+    (el) => el.value
+  );
 
   let msg = `Namaskara! Wedding RSVP for Sanjana & Sangamesh (#Sanmesh):\n\n`;
   msg += `*Name:* ${name}\n`;
@@ -742,11 +976,11 @@ document.getElementById("rsvpForm").addEventListener("submit", (e) => {
   if (song) msg += `*Dance Floor Song:* ${song}\n`;
   if (note) msg += `*Message:* ${note}\n`;
 
-  window.open(`[https://wa.me/$](https://wa.me/$){target}?text=${encodeURIComponent(msg)}`, "_blank");
+  window.open(`https://wa.me/${target}?text=${encodeURIComponent(msg)}`, "_blank");
 });
 
 // =========================================================
-// 9. SCROLL FADE-IN OBSERVER
+// 10. SCROLL FADE-IN OBSERVER
 // =========================================================
 const observer = new IntersectionObserver(
   (entries) => {
